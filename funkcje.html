@@ -1,0 +1,2189 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funkcje | Akademia Analizy</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']]
+  }
+};
+</script>
+
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Akademia Analizy</div>
+
+    <ul>
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="ciagi.html">Ciągi</a></li>
+
+        <li><a href="pochodne.html">Pochodne</a></li>
+    </ul>
+</nav>
+
+<header class="page-header">
+
+    <h1>📈 Funkcje</h1>
+
+    
+
+    <div class="page-nav">
+        <a href="#teoria" class="nav-button">
+             Teoria
+        </a>
+
+        <a href="#zadania" class="nav-button secondary">
+             Zadania 
+        </a>
+    </div>
+
+</header>
+
+<section class="content-box" id="teoria">
+
+    <h2>Czym jest funkcja?</h2>
+
+    <p>
+        W matematyce często opisujemy zależności pomiędzy różnymi wielkościami.
+        Przykładowo każdej liczbie możemy przyporządkować jej kwadrat,
+        każdemu uczniowi jego numer w dzienniku, a każdej wartości czasu
+        odpowiadające jej położenie poruszającego się obiektu.
+    </p>
+
+    <p>
+        Funkcja jest szczególnym rodzajem przyporządkowania. Każdemu elementowi
+        jednego zbioru przyporządkowuje dokładnie jeden element drugiego zbioru.
+    </p>
+
+    <p>
+        Intuicyjnie funkcję można traktować jako regułę lub „maszynę matematyczną”.
+        Podajemy argument, a funkcja zwraca dokładnie jedną wartość.
+    </p>
+
+    <div class="formula">
+        f(x)=2x+1
+    </div>
+
+    <p>
+        Dla tej funkcji otrzymujemy:
+    </p>
+
+    <div class="formula">
+        f(1)=3
+        <br><br>
+        f(2)=5
+        <br><br>
+        f(3)=7
+    </div>
+
+    <div class="remember-box">
+        <h3>Zapamiętaj</h3>
+
+        <p>
+            Funkcja przyporządkowuje każdemu argumentowi dokładnie jedną wartość.
+            Jeden argument nie może mieć dwóch różnych wartości funkcji.
+        </p>
+    </div>
+
+    <h2 class="section-title">Definicja funkcji</h2>
+
+    <p>
+        Niech <strong>X</strong> oraz <strong>Y</strong> będą zbiorami.
+        Funkcją określoną na zbiorze <strong>X</strong> o wartościach
+        w zbiorze <strong>Y</strong> nazywamy przyporządkowanie,
+        które każdemu elementowi <strong>x ∈ X</strong> przypisuje dokładnie
+        jeden element <strong>y ∈ Y</strong>.
+    </p>
+
+    <div class="formula">
+        f : X → Y
+    </div>
+
+    <p>
+        Jeżeli elementowi <strong>x</strong> przyporządkowana jest wartość
+        <strong>y</strong>, zapisujemy:
+    </p>
+
+    <div class="formula">
+        y = f(x)
+    </div>
+
+    <p>
+        Symbol <strong>x</strong> nazywamy argumentem funkcji,
+        natomiast <strong>f(x)</strong> oznacza wartość funkcji dla argumentu
+        <strong>x</strong>.
+    </p>
+
+    <div class="fact-box">
+        <h3>Warto wiedzieć</h3>
+
+        <p>
+            Nie każde przyporządkowanie jest funkcją. Aby przyporządkowanie było
+            funkcją, każdy argument musi mieć dokładnie jedną wartość.
+        </p>
+    </div>
+
+    <div class="fact-box">
+
+    <h3>Test pionowej prostej</h3>
+
+    <p>
+        Wykres przedstawia funkcję wtedy i tylko wtedy,
+        gdy każda prosta pionowa przecina go najwyżej w jednym punkcie.
+    </p>
+
+</div>
+<div class="visual-box">
+
+    <p>
+        Poniższe wizualizacje pokazują, jak sprawdzić, czy dany wykres
+        przedstawia funkcję.
+    </p>
+
+    <p>
+        <strong>Instrukcja:</strong> przesuwaj suwak i obserwuj pionową prostą.
+        Jeżeli w którymś momencie pionowa prosta przecina wykres w dwóch lub
+        więcej punktach, to taki wykres nie przedstawia funkcji.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/tcr6yddp?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+    <p style="margin-top:20px;">
+        W tej wizualizacji sprawdź, czy każdej wartości argumentu odpowiada
+        dokładnie jedna wartość funkcji.
+    </p>
+
+</div>
+
+<div class="visual-box">
+
+    <p>
+        <strong>Instrukcja:</strong> przesuwaj suwak i obserwuj czy pionowa prosta przecina wykres
+        więcej niż jeden raz.
+    </p>
+
+    <p>
+        Jeżeli dla jednego argumentu można odczytać kilka różnych wartości,
+        to taki wykres nie jest wykresem funkcji.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/jdetmvbv?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>W której wizualizacji pionowa prosta może przeciąć wykres kilka razy?</li>
+        <li>Dlaczego drugi przypadek nie spełnia definicji funkcji?</li>
+         <li>Czy przyporządkowanie każdej osobie jej numeru PESEL jest funkcją?</li>
+    </ul>
+
+</div>
+
+    <h2 class="section-title">Dziedzina funkcji</h2>
+
+    <p>
+        Dziedziną funkcji nazywamy zbiór wszystkich argumentów,
+        dla których funkcja jest określona.
+    </p>
+
+    <div class="formula">
+        D<sub>f</sub>
+    </div>
+
+    <p>
+        Jeśli funkcja zapisana jest jako:
+    </p>
+
+    <div class="formula">
+        f : X → Y
+    </div>
+
+    <p>
+        to zbiór <strong>X</strong> jest dziedziną tej funkcji.
+    </p>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Rozważmy funkcję:
+    </p>
+
+   <div class="formula">
+    f(x)=
+    <span class="fraction">
+        <span>1</span>
+        <span>x</span>
+    </span>
+    </div>
+
+    <p>
+        Nie można podstawić <strong>x=0</strong>, ponieważ dzielenie przez zero
+        nie jest określone.
+    </p>
+
+    <p>
+        Dziedziną tej funkcji jest więc zbiór wszystkich liczb rzeczywistych
+        oprócz zera.
+    </p>
+
+    <div class="formula">
+        D<sub>f</sub> = ℝ \ {0}
+    </div>
+
+    <div class="remember-box">
+        <h3>Zapamiętaj</h3>
+
+        <p>
+            Dziedzina funkcji odpowiada na pytanie:
+            <strong>jakie argumenty można podstawić do wzoru funkcji?</strong>
+        </p>
+    </div>
+
+    <h2 class="section-title">Przeciwdziedzina i zbiór wartości</h2>
+
+    <p>
+        W zapisie:
+    </p>
+
+    <div class="formula">
+        f : X → Y
+    </div>
+
+    <p>
+        zbiór <strong>Y</strong> nazywamy przeciwdziedziną funkcji.
+    </p>
+
+    <p>
+        Nie każdy element przeciwdziedziny musi być rzeczywiście przyjmowany
+        przez funkcję. Dlatego wprowadza się pojęcie zbioru wartości.
+    </p>
+
+    <p>
+        Zbiorem wartości funkcji nazywamy zbiór wszystkich wartości,
+        które funkcja faktycznie przyjmuje.
+    </p>
+
+    <div class="formula">
+        Zw<sub>f</sub> = { f(x) : x ∈ D<sub>f</sub> }
+    </div>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Dla funkcji:
+    </p>
+
+    <div class="formula">
+        f(x)=x²
+    </div>
+    
+
+    <p>
+        Każda wartość funkcji jest nieujemna, ponieważ kwadrat liczby rzeczywistej
+        nigdy nie jest ujemny.
+    </p>
+
+    <div class="formula">
+        Zw<sub>f</sub> = [0,∞)
+    </div>
+
+    <div class="fact-box">
+        <h3>Warto wiedzieć</h3>
+
+        <p>
+            Dziedzina mówi, jakie liczby można podstawić do funkcji.
+            Zbiór wartości mówi, jakie wyniki można otrzymać.
+        </p>
+    </div>
+
+    <h2 class="section-title">Wykres funkcji</h2>
+
+    <p>
+        Funkcję można przedstawić graficznie w układzie współrzędnych.
+        Każdemu argumentowi <strong>x</strong> odpowiada punkt:
+    </p>
+
+    <div class="formula">
+        (x, f(x))
+    </div>
+
+    <p>
+        Zbiór wszystkich takich punktów tworzy wykres funkcji.
+    </p>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Dla funkcji:
+    </p>
+
+    <div class="formula">
+        f(x)=x²
+    </div>
+
+    <p>
+        otrzymujemy między innymi punkty:
+    </p>
+
+    <div class="formula">
+        (-2,4), (-1,1), (0,0), (1,1), (2,4)
+    </div>
+
+    <p>
+        Wykres tej funkcji jest parabolą.
+    </p>
+
+    <div class="visual-box">
+        
+
+
+        
+
+
+        <p style="margin-top:20px;">
+            <iframe
+        src="https://www.geogebra.org/material/iframe/id/tw2aeuad/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+        </p>
+        <p>
+            Na wykresie funkcji <strong>f(x)=x²</strong> widzimy, że wartości
+            funkcji nigdy nie są ujemne.
+        </p>
+    </div>
+
+    <h2 class="section-title">Odczytywanie dziedziny i zbioru wartości z wykresu</h2>
+
+    <p>
+        Dziedzinę funkcji można odczytać z wykresu jako rzut wykresu na oś
+        <strong>OX</strong>.
+    </p>
+
+    <p>
+        Zbiór wartości funkcji można odczytać jako rzut wykresu na oś
+        <strong>OY</strong>.
+    </p>
+
+    <div class="remember-box">
+        <h3>Zapamiętaj</h3>
+
+        <p>
+            Rzut wykresu na oś <strong>OX</strong> pokazuje dziedzinę funkcji,
+            a rzut wykresu na oś <strong>OY</strong> pokazuje zbiór wartości funkcji.
+        </p>
+    </div>
+
+    <div class="question-box">
+        <h3>Zastanów się</h3>
+
+        <ul>
+            <li>Jaką dziedzinę ma funkcja f(x)=x²?</li>
+            <li>Jaki zbiór wartości ma funkcja f(x)=x²?</li>
+            <li>Dlaczego funkcja f(x)=1/x nie jest określona dla x=0?</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">Miejsce zerowe funkcji</h2>
+
+    <p>
+        Miejscem zerowym funkcji nazywamy taki argument, dla którego wartość
+        funkcji jest równa zero.
+    </p>
+
+    <div class="formula">
+        f(x)=0
+    </div>
+
+    <p>
+        Miejsce zerowe jest punktem, w którym wykres funkcji przecina lub dotyka
+        osi <strong>OX</strong>.
+    </p>
+
+
+    <div class="visual-box">
+        <iframe
+        src="https://www.geogebra.org/classic/vvuqtvs7?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+        <p>
+            Miejsce zerowe można odczytać z wykresu jako punkt przecięcia
+            wykresu z osią <strong>OX</strong>.
+        </p>
+    </div>
+
+
+
+<h2 class="section-title">
+    Funkcja różnowartościowa (iniekcja)
+</h2>
+
+<p>
+    Funkcję nazywamy różnowartościową, jeżeli różnym argumentom
+    odpowiadają różne wartości funkcji.
+</p>
+
+<div class="formula">
+    x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂)
+</div>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Dwa różne argumenty nie mogą mieć tej samej wartości funkcji.
+    </p>
+
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Funkcja jest różnowartościowa wtedy i tylko wtedy,
+        gdy każda prosta pozioma przecina jej wykres najwyżej w jednym punkcie.
+    </p>
+
+</div>
+
+<div class="visual-box">
+
+    <p>
+        <strong>Instrukcja:</strong> przesuwaj suwak i obserwuj położenie
+        poziomej prostej. Jeżeli w którymś momencie pozioma prosta przecina
+        wykres w dwóch lub więcej punktach, funkcja nie jest różnowartościowa.
+    </p>
+
+    <p>
+        Jeżeli dla każdej wartości pozioma prosta przecina wykres najwyżej
+        w jednym punkcie, funkcja jest różnowartościowa (iniekcją).
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/pmyam6wm?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+
+<div class="visual-box">
+
+
+    <p>
+        Ponownie przesuwaj suwak i obserwuj położenie poziomej prostej.
+        Sprawdź, czy dla każdej wartości przecina ona wykres najwyżej raz.
+    </p>
+
+    <p>
+        Jeżeli pozioma prosta przecina wykres więcej niż jeden raz,
+        oznacza to, że dwa różne argumenty mają tę samą wartość funkcji,
+        a więc funkcja nie jest różnowartościowa.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/nc8dmd6d?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Co oznacza przecięcie wykresu przez poziomą prostą w dwóch punktach?</li>
+        <li>Która z przedstawionych funkcji jest różnowartościowa?</li>
+    </ul>
+
+</div>
+
+<h2>
+    Funkcja „na” (suriekcja)
+</h2>
+
+<p>
+    Funkcję nazywamy funkcją „na”, jeżeli każda wartość należąca
+    do przeciwdziedziny jest przyjmowana przez funkcję.
+</p>
+
+<div class="formula">
+    Zw<sub>f</sub> = Y
+</div>
+
+<p>
+    Oznacza to, że zbiór wartości funkcji pokrywa się
+    z jej przeciwdziedziną.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Funkcja jest „na”, gdy nie istnieje element przeciwdziedziny,
+        który nie byłby wartością funkcji.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Bijekcja
+</h2>
+
+<p>
+    Funkcję nazywamy bijekcją, jeżeli jest jednocześnie
+    funkcją różnowartościową oraz funkcją na.
+</p>
+
+<div class="formula">
+    bijekcja = iniekcja + surjekcja
+</div>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Każdemu elementowi przeciwdziedziny odpowiada dokładnie jeden argument.
+    </p>
+
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Funkcja bijektywna nie posiada powtórzeń wartości
+        oraz osiąga wszystkie elementy przeciwdziedziny.
+    </p>
+
+</div>
+
+
+<h2 class="section-title">Funkcja okresowa</h2>
+
+<p>
+    Niektóre funkcje powtarzają swoje wartości w regularnych odstępach.
+    Oznacza to, że po przesunięciu wykresu o pewną odległość wzdłuż osi OX
+    otrzymujemy ten sam kształt wykresu.
+</p>
+
+<p>
+    Takie funkcje nazywamy <strong>funkcjami okresowymi</strong>.
+</p>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+
+    <p>
+        W funkcji okresowej ten sam przebieg wykresu powtarza się wielokrotnie.
+        Wystarczy poznać zachowanie funkcji na jednym okresie, aby przewidzieć
+        jej wartości dla wszystkich pozostałych argumentów.
+    </p>
+
+</div>
+
+<h3>Definicja</h3>
+
+<p>
+    Funkcja jest okresowa, jeżeli istnieje liczba dodatnia <strong>T</strong> taka, że:
+</p>
+
+<div class="formula">
+    f(x + T) = f(x)
+</div>
+
+<p>
+    dla każdego argumentu należącego do dziedziny funkcji.
+</p>
+
+<p>
+    Liczbę <strong>T</strong> nazywamy okresem funkcji.
+    Najmniejszy dodatni okres funkcji nazywamy
+    <strong>okresem podstawowym</strong>.
+</p>
+
+<div class="fact-box">
+
+    <h3>Przykład z życia</h3>
+
+    <p>
+        Zjawiska okresowe spotykamy bardzo często.
+        Pory roku, fazy Księżyca czy ruch wskazówek zegara
+        powtarzają się w regularnych odstępach czasu.
+        Funkcje okresowe pozwalają opisywać takie cykliczne zjawiska.
+    </p>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy każda funkcja jest okresowa?</li>
+        <li>Jaki okres ma funkcja sinus?</li>
+        <li>Czy funkcja stała jest funkcją okresową?</li>
+    </ul>
+
+</div>
+
+<h2 class="section-title">Parzystość funkcji</h2>
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+
+    <p>
+        W funkcji parzystej wartości dla argumentów przeciwnych są takie same.
+        Oznacza to, że wykres po lewej stronie osi OY jest lustrzanym odbiciem
+        wykresu po prawej stronie.
+    </p>
+
+</div>
+
+    <p>
+        Funkcja jest parzysta, jeżeli dla każdego argumentu <strong>x</strong>
+        z dziedziny zachodzi:
+    </p>
+
+    <div class="formula">
+        f(-x)=f(x)
+    </div>
+
+    <p>
+        Wykres funkcji parzystej jest symetryczny względem osi <strong>OY</strong>.
+    </p>
+
+    <h3>Przykład</h3>
+
+    <div class="formula">
+        f(x)=x²
+    </div>
+
+    <p>
+        Ponieważ:
+    </p>
+
+    <div class="formula">
+        f(-x)=(-x)²=x²=f(x)
+    </div>
+
+    <p>
+        funkcja <strong>f(x)=x²</strong> jest parzysta.
+    </p>
+
+ <h2 class="section-title">Nieparzystość funkcji</h2>
+
+    <p>
+        Funkcja jest nieparzysta, jeżeli dla każdego argumentu <strong>x</strong>
+        z dziedziny zachodzi:
+    </p>
+
+    <div class="formula">
+        f(-x)=-f(x)
+    </div>
+
+    <p>
+        Wykres funkcji nieparzystej jest symetryczny względem początku układu
+        współrzędnych.
+    </p>
+
+    <h3>Przykład</h3>
+
+    <div class="formula">
+        f(x)=x³
+    </div>
+
+    <p>
+        Ponieważ:
+    </p>
+
+    <div class="formula">
+        f(-x)=(-x)³=-x³=-f(x)
+    </div>
+
+    <p>
+        funkcja <strong>f(x)=x³</strong> jest nieparzysta.
+    </p>
+
+    <div class="question-box">
+        <h3>Zastanów się</h3>
+
+        <ul>
+            <li>Czy funkcja f(x)=x²+1 jest parzysta?</li>
+            <li>Czy funkcja f(x)=x³+x jest nieparzysta?</li>
+            <li>Jaką symetrię ma wykres funkcji parzystej?</li>
+        </ul>
+    </div>
+<h2 class="section-title">
+    Aktywność: rozpoznawanie funkcji parzystych i nieparzystych
+</h2>
+
+<p>
+    W poniższej aktywności możesz samodzielnie sprawdzić,
+    czy potrafisz rozpoznawać funkcje parzyste i nieparzyste
+    na podstawie ich wykresów.
+</p>
+
+<div class="visual-box">
+
+    <h3>Ćwiczenie</h3>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/dstbx3xa/width/900/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Po czym rozpoznasz funkcję parzystą na wykresie?</li>
+        <li>Po czym rozpoznasz funkcję nieparzystą na wykresie?</li>
+        <li>Czy każda funkcja jest parzysta lub nieparzysta?</li>
+        <li>Czy funkcja może być jednocześnie parzysta i nieparzysta?</li>
+    </ul>
+
+</div>
+<h2 class="section-title">Ograniczoność funkcji</h2>
+
+    <p>
+        Funkcja jest ograniczona z góry, jeżeli istnieje liczba <strong>M</strong>,
+        taka że dla każdego argumentu z dziedziny wartość funkcji jest od niej
+        mniejsza lub równa.
+    </p>
+
+    <div class="formula">
+        f(x) ≤ M
+    </div>
+
+    <p>
+        Funkcja jest ograniczona z dołu, jeżeli istnieje liczba <strong>m</strong>,
+        taka że:
+    </p>
+
+    <div class="formula">
+        f(x) ≥ m
+    </div>
+
+    <p>
+        Funkcja jest ograniczona, jeżeli jest jednocześnie ograniczona z góry
+        i z dołu.
+    </p>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Funkcja sinus jest ograniczona, ponieważ jej wartości zawsze należą
+        do przedziału od -1 do 1.
+    </p>
+
+    <div class="formula">
+        -1 ≤ sin(x) ≤ 1
+    </div>
+
+    <div class="fact-box">
+        <h3>Warto wiedzieć</h3>
+
+        <p>
+            Funkcja f(x)=x² jest ograniczona z dołu, ale nie jest ograniczona z góry.
+        </p>
+    </div>
+
+    <h2 class="section-title">Monotoniczność funkcji</h2>
+
+    <p>
+        Monotoniczność opisuje, w jaki sposób zmieniają się wartości funkcji,
+        gdy rośnie argument.
+    </p>
+
+    <h3>Funkcja rosnąca</h3>
+
+    <p>
+        Funkcja jest rosnąca, jeżeli dla każdych dwóch argumentów
+        <strong>x₁</strong> oraz <strong>x₂</strong> z dziedziny zachodzi:
+    </p>
+
+    <div class="formula">
+        x₁ &lt; x₂ ⇒ f(x₁) &lt; f(x₂)
+    </div>
+
+    <p>
+        Oznacza to, że wraz ze wzrostem argumentu rośnie wartość funkcji.
+    </p>
+
+    <h3>Funkcja malejąca</h3>
+
+    <p>
+        Funkcja jest malejąca, jeżeli:
+    </p>
+
+    <div class="formula">
+        x₁ &lt; x₂ ⇒ f(x₁) &gt; f(x₂)
+    </div>
+
+    <p>
+        Oznacza to, że wraz ze wzrostem argumentu wartości funkcji maleją.
+    </p>
+
+    <h3>Funkcja stała</h3>
+
+    <p>
+        Funkcja jest stała, jeżeli dla wszystkich argumentów z dziedziny
+        przyjmuje tę samą wartość.
+    </p>
+
+    <div class="formula">
+        f(x)=c
+    </div>
+
+    <div class="remember-box">
+        <h3>Zapamiętaj</h3>
+
+        <p>
+            Funkcje rosnące, malejące i stałe opisują sposób zmiany wartości
+            funkcji wraz ze zmianą argumentu.
+        </p>
+    </div>
+
+    <div class="question-box">
+        <h3>Zastanów się</h3>
+
+        <ul>
+            <li>Czy funkcja f(x)=2x+1 jest rosnąca?</li>
+            <li>Czy funkcja f(x)=-x jest malejąca?</li>
+            <li>Jak wygląda wykres funkcji stałej?</li>
+        </ul>
+    </div>
+<div class="visual-box">
+
+    <h3>Aktywność: rozpoznawanie monotoniczności funkcji</h3>
+
+    <p>
+        Na poniższej wizualizacji przedstawiono różne wykresy funkcji.
+        Przeanalizuj ich przebieg i określ, czy funkcja jest rosnąca,
+        malejąca, niemalejąca, nierosnąca, czy też nie jest monotoniczna.
+    </p>
+
+    <p>
+        <strong>Wskazówka:</strong> możesz przesuwać niebieskie punkty
+        znajdujące się na wykresach. Obserwuj, jak zmieniają się wartości
+        funkcji wraz ze wzrostem argumentu i na tej podstawie określ
+        monotoniczność funkcji.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/ep2VACv4?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+    <p style="margin-top:20px;">
+        Zwróć uwagę, czy wraz ze wzrostem argumentu wartości funkcji rosną,
+        maleją, czy też zmieniają swoje zachowanie na różnych przedziałach.
+    </p>
+
+</div>
+    
+<div class="visual-box">
+
+    <h3>Mini test:</h3>
+
+    <p>
+        Sprawdź swoją wiedzę dotyczącą monotoniczności funkcji.
+        Przeanalizuj przedstawione wykresy i określ,
+        czy funkcja jest rosnąca, malejąca,
+        niemalejąca, nierosnąca czy nie jest monotoniczna.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/wAggVEfa"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+    
+
+   
+
+    <h2 class="section-title">Przekształcenia wykresów funkcji</h2>
+
+    <p>
+        Wykres funkcji można przesuwać, odbijać i rozciągać.
+        Pozwala to budować nowe funkcje na podstawie znanych wykresów.
+    </p>
+
+    <h3>Przesunięcie w górę lub w dół</h3>
+
+    <div class="formula">
+        y = f(x) + a
+    </div>
+
+    <p>
+        Jeżeli <strong>a &gt; 0</strong>, wykres przesuwa się w górę.
+        Jeżeli <strong>a &lt; 0</strong>, wykres przesuwa się w dół.
+    </p>
+
+    <h3>Przesunięcie w lewo lub w prawo</h3>
+
+    <div class="formula">
+        y = f(x-a)
+    </div>
+
+    <p>
+        Wykres przesuwa się w prawo o <strong>a</strong> jednostek.
+    </p>
+
+    <h3>Odbicie względem osi OX</h3>
+
+    <div class="formula">
+        y = -f(x)
+    </div>
+
+    <h3>Odbicie względem osi OY</h3>
+
+    <div class="formula">
+        y = f(-x)
+    </div>
+
+    <h2 class="section-title">Funkcja odwrotna</h2>
+
+    <p>
+        Funkcja odwrotna odwraca działanie danej funkcji.
+        Jeżeli funkcja <strong>f</strong> przyporządkowuje argumentowi
+        <strong>x</strong> wartość <strong>y</strong>, to funkcja odwrotna
+        przyporządkowuje wartości <strong>y</strong> argument <strong>x</strong>.
+    </p>
+
+    <div class="formula">
+        f(x)=y ⇔ f⁻¹(y)=x
+    </div>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Dla funkcji:
+    </p>
+
+    <div class="formula">
+        f(x)=x+3
+    </div>
+
+    <p>
+        funkcją odwrotną jest:
+    </p>
+
+    <div class="formula">
+        f⁻¹(x)=x-3
+    </div>
+
+    <div class="fact-box">
+        <h3>Warto wiedzieć</h3>
+
+        <p>
+            Nie każda funkcja posiada funkcję odwrotną. Aby funkcja miała funkcję
+            odwrotną, różne argumenty muszą prowadzić do różnych wartości.
+        </p>
+    </div>
+
+    <p> Jeżeli funkcja przyporządkowuje argumentowi x wartość y, to funkcja odwrotna przyporządkowuje wartości y argument x. </p>
+    <div class="remember-box"> <h3>Zapamiętaj</h3> <p> Każdy punkt o współrzędnych (x,y) na wykresie funkcji odpowiada punktowi (y,x) na wykresie funkcji odwrotnej. </p> </div>
+
+    <h2 class="section-title">Złożenie funkcji</h2>
+
+    <p>
+        Złożenie funkcji polega na wykonaniu jednej funkcji po drugiej.
+    </p>
+
+    <p>
+        Jeżeli mamy funkcje <strong>f</strong> oraz <strong>g</strong>,
+        to złożenie zapisujemy:
+    </p>
+
+    <div class="formula">
+        (f ∘ g)(x)=f(g(x))
+    </div>
+
+    <h3>Przykład</h3>
+
+    <p>
+        Niech:
+    </p>
+
+    <div class="formula">
+        f(x)=x²
+        <br><br>
+        g(x)=x+1
+    </div>
+
+    <p>
+        Wtedy:
+    </p>
+
+    <div class="formula">
+        (f ∘ g)(x)=f(g(x))=(x+1)²
+    </div>
+
+    <div class="question-box">
+        <h3>Zastanów się</h3>
+
+        <ul>
+            <li>Czy zawsze f(g(x)) = g(f(x))?</li>
+            <li>Oblicz f(g(2)) dla f(x)=x² oraz g(x)=x+1.</li>
+        </ul>
+    </div>
+
+   <h2 class="section-title">
+    Granica funkcji w punkcie
+</h2>
+
+<p>
+    Rozważmy funkcję określoną w pewnym otoczeniu punktu x₀.
+    Interesuje nas, jak zachowują się wartości funkcji,
+    gdy argument coraz bardziej zbliża się do tego punktu.
+</p>
+
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Granica funkcji opisuje, do jakiej wartości zbliżają się
+        wartości funkcji, gdy argument zbliża się do określonego punktu.
+    </p>
+
+</div>
+
+<h3>Przykład</h3>
+
+<div class="formula">
+    f(x)=x²
+</div>
+
+<p>
+    Gdy argument x zbliża się do liczby 2,
+    wartości funkcji zbliżają się do liczby 4.
+</p>
+
+<div class="formula">
+    lim<sub>x→2</sub> x² = 4
+</div>
+
+<h3>Definicja</h3>
+
+<p>
+    Mówimy, że granicą funkcji <strong>f</strong> w punkcie <strong>x₀</strong> jest liczba <strong>g</strong>,
+    jeżeli wartości funkcji zbliżają się do liczby <strong>g</strong>,
+    gdy argument <strong>x</strong> zbliża się do liczby <strong>x₀</strong>.
+</p>
+
+<div class="formula">
+    lim<sub>x→x₀</sub> f(x)=g
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Badając granicę funkcji, interesuje nas zachowanie funkcji
+        w pobliżu danego punktu, a niekoniecznie jej wartość dokładnie
+        w tym punkcie.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Granice jednostronne
+</h2>
+
+<p>
+    Dotychczas rozważaliśmy sytuację, w której argument zbliżał się
+    do danego punktu z obu stron jednocześnie.
+</p>
+
+<p>
+    Czasami interesuje nas zachowanie funkcji tylko z jednej strony.
+    W takim przypadku mówimy o granicy jednostronnej.
+</p>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Argument może zbliżać się do punktu z lewej strony
+        lub z prawej strony.
+    </p>
+
+</div>
+
+<h3>Granica lewostronna</h3>
+
+<p>
+    Granica lewostronna opisuje zachowanie funkcji,
+    gdy argument zbliża się do punktu od wartości mniejszych.
+</p>
+
+<div class="formula">
+    lim<sub>x→x₀⁻</sub> f(x)
+</div>
+
+<h3>Granica prawostronna</h3>
+
+<p>
+    Granica prawostronna opisuje zachowanie funkcji,
+    gdy argument zbliża się do punktu od wartości większych.
+</p>
+
+<div class="formula">
+    lim<sub>x→x₀⁺</sub> f(x)
+</div>
+
+<div class="fact-box">
+
+    <h3>Ważna własność</h3>
+
+    <p>
+        Granica funkcji w punkcie istnieje wtedy i tylko wtedy,
+        gdy granica lewostronna i prawostronna są sobie równe.
+    </p>
+
+</div>
+
+<div class="formula">
+    lim<sub>x→x₀⁻</sub> f(x)
+    =
+    lim<sub>x→x₀⁺</sub> f(x)
+</div>
+
+<div class="visual-box">
+
+    <iframe
+        src="https://www.geogebra.org/classic/GbP8kMV7?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Co oznacza zapis x→a⁻?</li>
+        <li>Co oznacza zapis x→a⁺?</li>
+        <li>Czy granica funkcji istnieje, gdy granice jednostronne są różne?</li>
+        <li>Dlaczego granice jednostronne są przydatne przy badaniu funkcji?</li>
+    </ul>
+
+</div>
+
+
+<h2 class="section-title">
+    Granica funkcji w nieskończoności
+</h2>
+
+<p>
+    Możemy badać zachowanie funkcji nie tylko w pobliżu wybranego punktu,
+    ale również dla bardzo dużych wartości argumentu.
+</p>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Granica funkcji w nieskończoności opisuje,
+        do jakiej wartości dążą wartości funkcji,
+        gdy argument staje się coraz większy lub coraz mniejszy.
+    </p>
+
+</div>
+
+<h3>Granica dla x dążącego do +∞</h3>
+
+<p>
+    Jeżeli wartości funkcji zbliżają się do liczby <strong>g</strong>,
+    gdy argument rośnie bez ograniczeń, zapisujemy:
+</p>
+
+<div class="formula">
+    lim<sub>x→+∞</sub> f(x)=g
+</div>
+
+<h3>Granica dla x dążącego do -∞</h3>
+
+<p>
+    Jeżeli wartości funkcji zbliżają się do liczby <strong>g</strong>,
+    gdy argument maleje bez ograniczeń, zapisujemy:
+</p>
+
+<div class="formula">
+    lim<sub>x→-∞</sub> f(x)=g
+</div>
+
+<h3>Przykład</h3>
+
+<div class="formula">
+    f(x)=<sup>1</sup>&frasl;<sub>x</sub>
+</div>
+
+<p>
+    Dla coraz większych wartości argumentu x,
+    wartości funkcji zbliżają się do zera.
+</p>
+
+<div class="formula">
+    lim<sub>x→+∞</sub> <sup>1</sup>&frasl;<sub>x</sub> = 0
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Wartość granicy informuje nas,
+        jak zachowuje się funkcja dla bardzo dużych
+        dodatnich lub ujemnych argumentów.
+    </p>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Jak zachowuje się funkcja f(x)=1/x dla bardzo dużych wartości x?</li>
+        <li>Czy granica przy x→+∞ zawsze jest taka sama jak przy x→−∞?</li>
+        <li>Jaką granicę ma funkcja stała?</li>
+    </ul>
+
+</div>
+
+
+<h2 class="section-title">
+    Granice niewłaściwe
+</h2>
+
+<p>
+    Nie zawsze wartości funkcji zbliżają się do konkretnej liczby.
+    Czasami rosną lub maleją bez ograniczeń.
+</p>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Granica niewłaściwa występuje wtedy,
+        gdy wartości funkcji stają się dowolnie duże
+        lub dowolnie małe.
+    </p>
+
+</div>
+
+<h3>Przykład</h3>
+
+<div class="formula">
+    f(x)=<sup>1</sup>&frasl;<sub>x²</sub>
+</div>
+
+<p>
+    Gdy argument x zbliża się do zera,
+    wartości funkcji rosną bez ograniczeń.
+</p>
+
+<div class="formula">
+    lim<sub>x→0</sub> <sup>1</sup>&frasl;<sub>x²</sub> = +∞
+</div>
+
+<h3>Granica równa +∞</h3>
+
+<p>
+    Oznacza, że wartości funkcji stają się coraz większe.
+</p>
+
+<div class="formula">
+    lim<sub>x→x₀</sub> f(x)=+∞
+</div>
+
+<h3>Granica równa -∞</h3>
+
+<p>
+    Oznacza, że wartości funkcji stają się coraz mniejsze.
+</p>
+
+<div class="formula">
+    lim<sub>x→x₀</sub> f(x)=-∞
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Granice niewłaściwe nie są liczbami rzeczywistymi.
+        Informują jedynie o nieograniczonym wzroście lub spadku
+        wartości funkcji.
+    </p>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Dlaczego funkcja 1/x² nie posiada granicy właściwej w punkcie 0?</li>
+        <li>Co oznacza zapis +∞?</li>
+        <li>Co oznacza zapis -∞?</li>
+    </ul>
+
+</div>
+
+
+
+<h2 class="section-title">
+    Ciągłość funkcji
+</h2>
+
+<p>
+    Jednym z najważniejszych pojęć analizy matematycznej jest ciągłość funkcji.
+    Intuicyjnie funkcja jest ciągła wtedy, gdy jej wykres można narysować
+    bez odrywania ołówka od kartki.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+    <p>
+        Funkcja jest ciągła w punkcie, jeżeli nie występują w nim
+        żadne przerwy, skoki ani „dziury” w wykresie.
+    </p>
+
+</div>
+
+<h3>Definicja</h3>
+
+<p>
+    Funkcja f jest ciągła w punkcie x₀, jeżeli spełnione są trzy warunki:
+</p>
+
+<ol>
+    <li>istnieje wartość funkcji f(x₀),</li>
+    <li>istnieje granica funkcji w punkcie a,</li>
+    <li>wartość funkcji jest równa granicy funkcji.</li>
+</ol>
+
+<div class="fact-box">
+
+    <h3>Warunki ciągłości funkcji</h3>
+
+    <p>
+        Funkcja f jest ciągła w punkcie x₀ wtedy i tylko wtedy, gdy:
+    </p>
+
+    <ol>
+
+        <li>istnieje wartość funkcji f(x₀),</li>
+
+        <li>istnieje granica funkcji w punkcie x₀,</li>
+
+        <li>zachodzi równość</li>
+
+    </ol>
+
+    
+
+</div>
+
+
+<div class="formula">
+    lim<sub>x→x₀</sub> f(x) = f(x₀)
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Funkcja jest ciągła w punkcie wtedy, gdy jej wartość zgadza się
+        z granicą funkcji w tym punkcie.
+    </p>
+
+</div>
+
+
+<div class="fact-box">
+
+    <h3>Definicja Cauchy'ego</h3>
+
+    <p>
+        Bardziej formalna definicja ciągłości funkcji została podana
+        przez Cauchy'ego i opiera się na pojęciu granicy funkcji.
+    </p>
+
+    <p>
+        Funkcja f jest ciągła w punkcie a wtedy i tylko wtedy, gdy:
+    </p>
+
+   <div class="formula">
+    |x − x₀| &lt; δ ⇒ |f(x) − f(x₀)| &lt; ε
+</div>
+
+    <p>
+        dla każdej liczby ε > 0 można dobrać taką liczbę δ > 0,
+        aby spełniona była powyższa zależność.
+    </p>
+
+</div>
+
+
+<div class="visual-box">
+
+
+
+
+    <iframe
+        src="https://www.geogebra.org/classic/BjYTAsCP?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+
+
+
+
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy każda funkcja posiada punkty nieciągłości?</li>
+        <li>Dlaczego funkcja 1/x nie jest ciągła w punkcie 0?</li>
+        <li>Czy funkcja może mieć granicę, ale nie być ciągła?</li>
+    </ul>
+
+</div>
+
+
+<section class="content-box" id="zadania">
+
+    <h2>Zadania</h2>
+
+    <p>
+        W tej części znajdują się zadania rozwijające intuicję dotyczącą funkcji,
+        ich własności oraz wykresów.
+    </p>
+
+    <div class="question-box">
+    <h3>Zadanie 1</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <h3 style="margin-top: 0; color: #1a202c; font-size: 1.25rem;"></h3>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Jeżeli
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; font-style: italic; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \(f(x)=\dfrac{2x}{3x+4}\)
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            oraz
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; font-style: italic; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \(f(g(x))=x,\)
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            to:
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 20px 0; font-weight: bold; color: #4a5568;">
+
+           <div class="options-grid">
+    <div class="option-item"><strong>A)</strong>&nbsp;&nbsp;\(g(x)=\dfrac{3x+4}{2x}\)</div>
+    <div class="option-item"><strong>B)</strong>&nbsp;&nbsp;\(g(x)=\dfrac{3x}{2x+4}\)</div>
+    <div class="option-item"><strong>C)</strong>&nbsp;&nbsp;\(g(x)=\dfrac{2x+4}{4x}\)</div>
+    <div class="option-item"><strong>D)</strong>&nbsp;&nbsp;\(g(x)=\dfrac{4x}{2-3x}\)</div>
+    <div class="option-item"><strong>E)</strong>&nbsp;&nbsp;\(g(x)=\dfrac{2-3x}{4x}\)</div>
+</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Zauważ, że warunek \(f(g(x))=x\) oznacza, że funkcja
+            \(g\) jest funkcją odwrotną do funkcji \(f\).
+            Wyznacz funkcję odwrotną rozwiązując równanie
+            \(y=\dfrac{2x}{3x+4}\) względem \(x\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik1.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+    <div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2007, zadanie 24.
+</div>
+
+</div>
+
+
+    <div class="question-box">
+        <h3>Zadanie 2</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Który z poniższych wykresów jest wykresem funkcji
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            y=\sqrt{\left|(1+x)(1-|x|)\right|}
+            \]
+        </div>
+
+        <div style="text-align: center; margin: 20px 0;">
+    <img src="wykres2.png"
+         alt="Wykresy do zadania"
+         style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+</div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Najpierw rozpatrz dwa przypadki: \(x \ge 0\) oraz \(x < 0\), ponieważ we wzorze występuje wartość bezwzględna \(|x|\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+                <source src="filmiki/ffilmik2.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania filmów.
+            </video>
+    </details>
+    <div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2007, zadanie 22.
+</div>
+</div>
+    
+
+    
+
+    <div class="question-box">
+    <h3>Zadanie 3</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Jeżeli \(f\) jest taką funkcją, że
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \(f(2005)=2008\)
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            oraz dla każdej liczby całkowitej \(x\) zachodzi równość
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \(f(x+1)=2f(x)-2002\)
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Wartość \(f(2004)\) jest równa:
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 20px 0; font-weight: bold; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong>&nbsp;&nbsp;\(2004\)</div>
+            <div class="option-item"><strong>B)</strong>&nbsp;&nbsp;\(2005\)</div>
+            <div class="option-item"><strong>C)</strong>&nbsp;&nbsp;\(2008\)</div>
+            <div class="option-item"><strong>D)</strong>&nbsp;&nbsp;\(2010\)</div>
+            <div class="option-item"><strong>E)</strong>&nbsp;&nbsp;\(2016\)</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Skorzystaj z podanej zależności dla wartości \(x=2004\). Otrzymasz równanie
+            zawierające \(f(2004)\), które wystarczy rozwiązać.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik3.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+    <div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2005, zadanie 15.
+</div>
+</div>
+    <div class="question-box">
+        <h3>Zadanie 4</h3>
+
+<div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+    <div style="color: #2d3748; line-height: 1.6;">
+
+        <p>
+            Funkcja <i>f</i>, określona na zbiorze wszystkich dodatnich liczb rzeczywistych i przyjmująca wartości rzeczywiste, spełnia dla każdego <i>x</i> &gt; 0 warunek
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+    \[
+    2f(x) + 3f\left(\frac{2010}{x}\right) = 5x
+    \]
+</div>
+
+        <p>
+            Wartość <i>f</i>(6) jest równa:
+        </p>
+
+    </div>
+
+    <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+
+    <div class="option-item"><strong>A)</strong> \(993\)</div>
+    <div class="option-item"><strong>B)</strong> \(1\)</div>
+    <div class="option-item"><strong>C)</strong> \(2009\)</div>
+    <div class="option-item"><strong>D)</strong> \(1013\)</div>
+    <div class="option-item"><strong>E)</strong> \(923\)</div>
+
+</div>
+
+</div>
+
+<details class="hint-box">
+    <summary>💡 Pokaż wskazówkę</summary>
+    <p>
+        Podstaw kolejno <i>x</i> = 6 oraz <i>x</i> = 335. Otrzymasz układ dwóch równań z niewiadomymi
+        <i>f</i>(6) i <i>f</i>(335), który wystarczy rozwiązać.
+    </p>
+</details>
+
+<details class="video-box">
+    <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+    <video controls class="video-player">
+        <source src="filmiki/ffilmik4.mp4" type="video/mp4">
+        Twoja przeglądarka nie obsługuje odtwarzania filmów.
+    </video>
+</details>
+<div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2010, zadanie 29.
+</div>
+    </div>
+<div class="question-box">
+    <h3>Zadanie 5</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Która z następujących funkcji ma wykres symetryczny względem osi \(Oy\)?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+
+            <div class="option-item"><strong>A)</strong> \(y=x^2+x\)</div>
+
+            <div class="option-item"><strong>B)</strong> \(y=x^2\sin x\)</div>
+
+            <div class="option-item"><strong>C)</strong> \(y=x\cos x\)</div>
+
+            <div class="option-item"><strong>D)</strong> \(y=x\sin x\)</div>
+
+            <div class="option-item"><strong>E)</strong> \(y=x^3\)</div>
+
+        </div>
+
+</div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Wykres funkcji jest symetryczny względem osi \(Oy\), gdy funkcja jest <strong>parzysta</strong>, czyli spełnia warunek
+            \(f(-x)=f(x)\).
+            Sprawdź tę własność dla każdej z podanych funkcji, korzystając z własności funkcji \(\sin x\) i \(\cos x\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik5.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+    <div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2006, zadanie 11.
+</div>
+
+</div>
+
+    <div class="question-box">
+    <h3>Zadanie 6</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Rysunek poniżej przedstawia wykresy funkcji \(y=f(x)\) oraz
+            \(y=g(x)\), określonych na zbiorze liczb rzeczywistych.
+            Każdy z tych wykresów składa się z dwóch półprostych
+            prostopadłych. Która z następujących równości jest spełniona
+            dla wszystkich liczb rzeczywistych?
+        </p>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="wykres3.png"
+                 alt="Wykresy do zadania"
+                 style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Porównaj położenie wykresów \(f\) i \(g\). Zastanów się,
+            jakie przesunięcie oraz odbicie przekształca jeden wykres
+            w drugi. Pamiętaj, że zapis \(f(x+a)\) oznacza przesunięcie
+            wykresu o \(a\) jednostek w lewo.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik6.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+    <div class="question-source">
+    Źródło: Kangur Matematyczny, Student 2004, zadanie 23.
+</div>
+
+</div>
+    <div class="question-box">
+    <h3>Zadanie 7</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Funkcja \(f(x)=ax+b\) spełnia równości:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(f(f(1)))=29,\qquad
+            f(f(f(0)))=2.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ile jest równe \(a\)?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+
+            <div class="option-item"><strong>A)</strong> \(1\)</div>
+            <div class="option-item"><strong>B)</strong> \(2\)</div>
+            <div class="option-item"><strong>C)</strong> \(3\)</div>
+            <div class="option-item"><strong>D)</strong> \(4\)</div>
+            <div class="option-item"><strong>E)</strong> \(5\)</div>
+
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Oblicz wzór na \(f(f(f(x)))\), korzystając z postaci
+            \(f(x)=ax+b\). Następnie podstaw \(x=1\) oraz \(x=0\)
+            i rozwiąż otrzymany układ równań.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik7.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2014, zadanie 20.
+    </div>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 8</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Rysunek obok przedstawia wykresy funkcji
+            \(y=f(x)\) oraz \(y=g(x)\).
+            Jaki jest związek pomiędzy tymi funkcjami?
+        </p>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="wykres4.png"
+                 alt="Wykresy do zadania"
+                 style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Zastanów się, jakie przekształcenia (przesunięcie oraz odbicie względem osi)
+            przekształcają wykres funkcji \(f\) w wykres funkcji \(g\).
+            Zwróć uwagę na położenie wierzchołków oraz kierunek ramion obu wykresów.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik8.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2009, zadanie 19.
+    </div>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 9</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Funkcja \(f:\mathbb{R}\to\mathbb{R}\) spełnia warunek
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(x-a)+f(x)+f(x+a)=0
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            dla dowolnej liczby rzeczywistej \(a\ne 0\).
+            Wykazać, że \(f\) jest funkcją okresową.
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Podstaw w warunku kolejno różne wartości argumentów, np. \(x\), \(x+a\) oraz \(x+2a\).
+            Spróbuj otrzymać zależność postaci \(f(x+T)=f(x)\), gdzie \(T\ne 0\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik9.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+    Źródło: Jan Kowalik, Tomasz Szwed, <i>Matematyka dla odważnych</i>, zadanie 1.35.
+</div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 10</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Rysunek przedstawia wykresy dwóch funkcji określonych na odcinku domkniętym \([-1;1]\).
+        </p>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="wykres5.png"
+                 alt="Wykresy funkcji f i g"
+                 style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Która z poniższych równości jest prawdziwa?
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Zwróć uwagę, że wykres funkcji \(g\) wygląda jak „złożenie” fragmentów wykresu \(f\)
+            po zastosowaniu wartości bezwzględnej. Sprawdź, co robią przekształcenia
+            \(f(|x|)\), \(|f(x)|\) oraz \(|f(|x|)|\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik10.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 1998, zadanie 20.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 11</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Jeżeli funkcja \(f\) spełnia dla każdej liczby rzeczywistej \(x\) warunek
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            (f(x))^2=f(x^2),
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            to:
+        </p>
+
+        
+
+            <div class="option-item"><strong>A)</strong> Funkcja \(f\) jest parzysta.</div>
+
+<div class="option-item"><strong>B)</strong> Funkcja \(f\) jest nieparzysta.</div>
+
+<div class="option-item"><strong>C)</strong> Funkcja \(y=(f(x))^4\) jest parzysta.</div>
+
+<div class="option-item"><strong>D)</strong> Funkcja \(f\) jest nieujemna.</div>
+
+<div class="option-item"><strong>E)</strong> Funkcja \(y=(f(x))^3\) jest nieparzysta.</div>
+       
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Zauważ, że dla liczb \(x\) i \(-x\) zachodzi
+            \[
+            x^2=(-x)^2.
+            \]
+            Porównaj wartości \((f(x))^2\) oraz \((f(-x))^2\), a następnie sprawdź, która z podanych własności musi być zawsze spełniona.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik11.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 1998, zadanie 28.
+    </div>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 12</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Udowodnić, że nie istnieje funkcja ciągła
+            \(f:\mathbb{R}\to\mathbb{R}\) spełniająca warunek
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(f(x))=-x
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            dla każdego \(x\).
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Załóż, że taka funkcja istnieje. Zastanów się, co wynika z ciągłości funkcji \(f\) oraz złożenia
+            \(f(f(x))=-x\). Warto rozważyć, czy funkcja \(f\) może być rosnąca lub malejąca.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik12.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Olimpiada Matematyczna, XXXII, II etap, zadanie 3.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 14</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Funkcja \(f\), określona na zbiorze wszystkich liczb całkowitych,
+            przyjmuje tylko wartości dodatnie i spełnia warunek
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(n)>\frac{1}{2}\left(f(n-1)+f(n+1)\right)
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            dla
+            \[
+            n=0,1,-1,2,-2,\ldots
+            \]
+            Dowieść, że funkcja \(f\) jest stała.
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Załóż przeciwnie, że funkcja nie jest stała. Porównaj wartości funkcji
+            w sąsiednich punktach i wykorzystaj podaną nierówność, aby zbadać,
+            jak zachowują się kolejne wyrazy ciągu \(\{f(n)\}\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/ffilmik13.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        📚 Źródło: Olimpiada Matematyczna, XXVIII, I etap, zadanie 9.
+    </div>
+
+</div>
+
+</section>
+
+</body>
+</html>

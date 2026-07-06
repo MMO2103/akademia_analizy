@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pochodne | Akademia Analizy</title>
+
+    <link rel="stylesheet" href="style.css">
+     <script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']]
+  }
+};
+</script>
+
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Akademia Analizy</div>
+
+    <ul>
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="funkcje.html">Funkcje</a></li>
+        <li><a href="ciagi.html">Ciągi</a></li>
+
+    </ul>
+</nav>
+
+<header class="page-header">
+
+    <h1>📐 Pochodne</h1>
+
+    <p>
+        Wprowadzenie do pojęcia pochodnej, tempa zmian funkcji
+        oraz interpretacji geometrycznej.
+    </p>
+
+    <div class="page-nav">
+        <a href="#teoria" class="nav-button">
+        Teoria
+        </a>
+
+        <a href="#zadania" class="nav-button secondary">
+            Zadania
+        </a>
+    </div>
+
+</header>
+
+<section class="content-box" id="teoria">
+
+
+<h2 class="section-title">
+    Pochodna funkcji
+</h2>
+
+<p>
+    Jednym z najważniejszych pojęć analizy matematycznej jest pochodna funkcji.
+    Pozwala ona opisywać tempo zmian różnych zjawisk oraz badać własności
+    wykresów funkcji.
+</p>
+
+<p>
+    Aby zrozumieć sens pochodnej, warto spojrzeć na nią z dwóch perspektyw:
+    fizycznej oraz geometrycznej.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Pochodna opisuje szybkość zmian funkcji w danym punkcie.
+        Informuje nas, jak szybko rośnie lub maleje wartość funkcji
+        oraz jak stromy jest jej wykres.
+    </p>
+
+</div>
+
+<h3>Motywacja fizyczna</h3>
+
+<p>
+    Rozważmy ruch samochodu. Znając przebytą drogę oraz czas przejazdu,
+    możemy obliczyć prędkość średnią.
+</p>
+
+<div class="formula">
+    prędkość średnia =
+    <span class="fraction">
+        <span>droga</span>
+        <span>czas</span>
+    </span>
+</div>
+
+<p>
+    W praktyce często interesuje nas jednak prędkość w konkretnej chwili,
+    na przykład dokładnie po 5 sekundach ruchu.
+</p>
+
+<p>
+    Pochodna pozwala wyznaczyć właśnie taką prędkość chwilową.
+</p>
+
+<h3>Motywacja geometryczna</h3>
+
+<p>
+    Na wykresie funkcji możemy wybrać dwa punkty i poprowadzić przez nie
+    prostą nazywaną sieczną.
+</p>
+
+<p>
+    Nachylenie tej prostej opisuje średnie tempo zmian funkcji pomiędzy
+    rozważanymi punktami.
+</p>
+
+<p>
+    Jeżeli punkty zaczniemy coraz bardziej do siebie zbliżać,
+    sieczna będzie stopniowo przechodziła w styczną do wykresu funkcji.
+</p>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Nachylenie stycznej do wykresu funkcji w danym punkcie
+        jest interpretacją geometryczną pochodnej.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Definicja pochodnej
+</h2>
+
+<p>
+    Iloraz różnicowy opisuje średnie tempo zmian funkcji pomiędzy dwoma
+    punktami wykresu. Aby wyznaczyć tempo zmian w jednym, konkretnym punkcie,
+    należy zmniejszać odległość pomiędzy tymi punktami.
+</p>
+
+<p>
+    Gdy przyrost argumentu Δx dąży do zera, sieczna przechodząca przez dwa
+    punkty wykresu przechodzi w styczną. Granica ilorazu różnicowego
+    nazywana jest pochodną funkcji.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Pochodną funkcji f w punkcie x nazywamy granicę ilorazu różnicowego,
+        o ile granica ta istnieje.
+    </p>
+
+    <div class="formula">
+        f'(x) =
+        lim<sub>Δx→0</sub>
+
+        <span class="fraction">
+            <span>f(x + Δx) − f(x)</span>
+            <span>Δx</span>
+        </span>
+    </div>
+
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Pochodna opisuje chwilowe tempo zmian funkcji oraz nachylenie
+        stycznej do wykresu funkcji w rozważanym punkcie.
+    </p>
+
+</div>
+<div class="visual-box">
+
+
+    <p>
+        Przesuwaj czerwone punkty i obserwuj, jak zmienia się położenie siecznej
+        przechodzącej przez dwa punkty wykresu funkcji.
+    </p>
+
+    <p>
+        Zwróć uwagę na wartość parametru h. Im mniejsza jest jego wartość,
+        tym bliżej siebie znajdują się oba punkty wykresu.
+    </p>
+
+    <p>
+        Gdy h dąży do zera, sieczna przechodzi w styczną do wykresu funkcji,
+        a iloraz różnicowy dąży do wartości pochodnej funkcji w punkcie x₀.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/classic/gRYRbCbk?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+<div class="visual-box">
+
+
+    <p>
+        Wpisz własną funkcję oraz wybierz punkt x₀.
+        Program automatycznie narysuje wykres funkcji
+        oraz styczną w wybranym punkcie.
+    </p>
+
+    <p>
+        Obserwuj, jak zmienia się położenie stycznej
+        dla różnych funkcji i różnych wartości x₀.
+    </p>
+
+    <p>
+        Wartość pochodnej w punkcie jest równa współczynnikowi
+        kierunkowemu stycznej do wykresu funkcji.
+    </p>
+
+    
+
+
+    <iframe
+        src="https://www.geogebra.org/classic/dJMZa84d?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Jak zmienia się położenie siecznej, gdy h dąży do zera?</li>
+        <li>Dlaczego styczna przechodzi tylko przez jeden punkt wykresu?</li>
+        <li>Jaką rolę odgrywa iloraz różnicowy w definicji pochodnej?</li>
+        <li>Co oznacza wartość pochodnej w punkcie x₀?</li>
+    </ul>
+
+</div>
+
+
+<h2 class="section-title">
+    Pochodne podstawowych funkcji
+</h2>
+
+<p>
+    Dla wielu często spotykanych funkcji pochodne zostały już wyznaczone.
+    Znajomość tych wzorów pozwala szybko obliczać pochodne bardziej
+    złożonych wyrażeń.
+</p>
+
+<div class="fact-box">
+
+    <h3>Najważniejsze wzory</h3>
+
+    <table class="derivative-table">
+
+        <tr>
+            <th>Funkcja</th>
+            <th>Pochodna</th>
+        </tr>
+
+        <tr>
+            <td>c</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>x</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>x²</td>
+            <td>2x</td>
+        </tr>
+
+        <tr>
+            <td>x³</td>
+            <td>3x²</td>
+        </tr>
+
+        <tr>
+            <td>xⁿ</td>
+            <td>n·xⁿ⁻¹</td>
+        </tr>
+
+        <tr>
+            <td>sin(x)</td>
+            <td>cos(x)</td>
+        </tr>
+
+        <tr>
+            <td>cos(x)</td>
+            <td>-sin(x)</td>
+        </tr>
+
+        <tr>
+            <td>tg(x)</td>
+            <td>
+                <span class="fraction">
+                    <span>1</span>
+                    <span>cos²(x)</span>
+                </span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>eˣ</td>
+            <td>eˣ</td>
+        </tr>
+
+        <tr>
+            <td>ln(x)</td>
+            <td>
+                <span class="fraction">
+                    <span>1</span>
+                    <span>x</span>
+                </span>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+<h2 class="section-title">
+    Reguły różniczkowania
+</h2>
+
+<p>
+    Znając pochodne funkcji elementarnych, możemy wyznaczać pochodne
+    bardziej złożonych wyrażeń za pomocą odpowiednich reguł.
+</p>
+
+<h3>Pochodna sumy</h3>
+
+<div class="formula">
+    (f(x)+g(x))' = f'(x)+g'(x)
+</div>
+
+<p>
+    Pochodna sumy dwóch funkcji jest sumą ich pochodnych.
+</p>
+
+<h3>Pochodna różnicy</h3>
+
+<div class="formula">
+    (f(x)-g(x))' = f'(x)-g'(x)
+</div>
+
+<p>
+    Pochodna różnicy dwóch funkcji jest różnicą ich pochodnych.
+</p>
+
+<h3>Pochodna iloczynu</h3>
+
+<div class="formula">
+    (f(x)·g(x))' = f'(x)·g(x)+f(x)·g'(x)
+</div>
+
+<p>
+    W przypadku iloczynu nie można różniczkować każdego czynnika osobno.
+    Należy skorzystać z powyższego wzoru.
+</p>
+
+<h3>Pochodna ilorazu</h3>
+
+<div class="formula">
+
+    <span class="fraction">
+        <span>f(x)</span>
+        <span>g(x)</span>
+    </span>
+
+    '
+
+    =
+
+    <span class="fraction">
+        <span>
+            f'(x)g(x)-f(x)g'(x)
+        </span>
+        <span>
+            (g(x))²
+        </span>
+    </span>
+
+</div>
+
+<p>
+    W mianowniku zawsze pojawia się kwadrat funkcji g(x).
+</p>
+
+<h3>Pochodna funkcji złożonej</h3>
+
+<div class="formula">
+    (f(g(x)))' = f'(g(x)) · g'(x)
+</div>
+
+<p>
+    Reguła ta pozwala różniczkować funkcje składające się z kilku warstw.
+</p>
+
+<div class="remember-box">
+
+    <h3>Przykłady</h3>
+
+    <div class="formula">
+        (x²+sin(x))' = 2x+cos(x)
+    </div>
+
+    <div class="formula">
+        (x²-cos(x))' = 2x+sin(x)
+    </div>
+
+    <div class="formula">
+        (sin(x²))' = cos(x²)·2x
+    </div>
+
+</div>
+
+<div class="fact-box">
+
+   <h3>Warto wiedzieć</h3>
+
+    <p>
+        Większość pochodnych spotykanych w praktyce wyznacza się
+        poprzez połączenie pochodnych funkcji elementarnych
+        oraz reguł różniczkowania.
+    </p>
+
+</div>
+<h2 class="section-title">
+    Pochodna a monotoniczność funkcji
+</h2>
+
+<p>
+    Pochodna pozwala badać, czy funkcja rośnie, maleje,
+    czy pozostaje stała na danym przedziale.
+</p>
+
+<p>
+    Kluczowe znaczenie ma znak pochodnej.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Jeżeli pochodna funkcji jest dodatnia na danym przedziale,
+        funkcja jest tam rosnąca. Jeżeli pochodna jest ujemna,
+        funkcja jest tam malejąca.
+    </p>
+
+</div>
+
+<h3>Funkcja rosnąca</h3>
+
+<p>
+    Jeżeli dla każdego argumentu z danego przedziału zachodzi:
+</p>
+
+<div class="formula">
+    f'(x) &gt; 0
+</div>
+
+<p>
+    to funkcja jest rosnąca na tym przedziale.
+</p>
+
+<h3>Funkcja malejąca</h3>
+
+<p>
+    Jeżeli dla każdego argumentu z danego przedziału zachodzi:
+</p>
+
+<div class="formula">
+    f'(x) &lt; 0
+</div>
+
+<p>
+    to funkcja jest malejąca na tym przedziale.
+</p>
+
+<h3>Funkcja stała</h3>
+
+<p>
+    Jeżeli dla każdego argumentu z danego przedziału zachodzi:
+</p>
+
+<div class="formula">
+    f'(x) = 0
+</div>
+
+<p>
+    to funkcja jest stała na tym przedziale.
+</p>
+<div class="visual-box">
+    <p>
+        W tej wizualizacji możesz wybrać różne funkcje i obserwować
+        odpowiadające im wykresy pochodnych.
+    </p>
+
+    
+ <iframe
+        src="https://www.geogebra.org/classic/DtJ37JpC?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+    <p>
+        Zwróć uwagę, że znak pochodnej pozwala określić monotoniczność funkcji.
+        Tam, gdzie pochodna jest dodatnia, funkcja rośnie.
+        Tam, gdzie pochodna jest ujemna, funkcja maleje.
+    </p>
+</div>
+<div class="fact-box">
+
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Warunki z pochodną stosujemy na przedziałach.
+        Pochodna równa zero w pojedynczym punkcie nie oznacza jeszcze,
+        że funkcja jest stała.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Ekstrema funkcji
+</h2>
+
+<p>
+    Jednym z najważniejszych zastosowań pochodnej jest wyznaczanie
+    największych i najmniejszych wartości funkcji.
+</p>
+
+<p>
+    Punkty, w których funkcja osiąga lokalne maksimum lub minimum,
+    nazywamy ekstremami lokalnymi.
+</p>
+
+<div class="remember-box">
+
+    <h3>Maksimum lokalne</h3>
+
+    <p>
+        Funkcja ma maksimum lokalne w punkcie x₀, jeżeli dla argumentów
+        znajdujących się odpowiednio blisko punktu x₀ wartości funkcji
+        nie są większe od wartości f(x₀).
+    </p>
+
+</div>
+
+<div class="formula">
+    f(x) ≤ f(x₀)
+</div>
+
+<div class="remember-box">
+
+    <h3>Minimum lokalne</h3>
+
+    <p>
+        Funkcja ma minimum lokalne w punkcie x₀, jeżeli dla argumentów
+        znajdujących się odpowiednio blisko punktu x₀ wartości funkcji
+        nie są mniejsze od wartości f(x₀).
+    </p>
+
+</div>
+
+<div class="formula">
+    f(x) ≥ f(x₀)
+</div>
+
+<div class="fact-box">
+
+    <h3>Związek pochodnej z ekstremami</h3>
+
+    <p>
+        Jeżeli funkcja posiada ekstremum lokalne w punkcie x₀
+        oraz jest różniczkowalna w tym punkcie, to:
+    </p>
+
+    <div class="formula">
+        f'(x₀)=0
+    </div>
+
+    <p>
+        Punkty spełniające ten warunek nazywamy punktami krytycznymi.
+    </p>
+
+</div>
+
+<h3>Jak znaleźć ekstrema funkcji?</h3>
+
+<ol>
+
+    <li>Oblicz pochodną funkcji.</li>
+
+    <li>Wyznacz miejsca zerowe pochodnej.</li>
+
+    <li>Zbadaj znak pochodnej po obu stronach punktu krytycznego.</li>
+
+</ol>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Jeżeli pochodna zmienia znak z dodatniego na ujemny,
+        funkcja posiada maksimum lokalne.
+    </p>
+
+    <p>
+        Jeżeli pochodna zmienia znak z ujemnego na dodatni,
+        funkcja posiada minimum lokalne.
+    </p>
+
+</div>
+
+<div class="remember-box">
+
+    <h3>Przykład</h3>
+
+    <div class="formula">
+        f(x)=x²
+    </div>
+
+    <div class="formula">
+        f'(x)=2x
+    </div>
+
+    <p>
+        Pochodna zeruje się dla x = 0.
+        Dla x &lt; 0 pochodna jest ujemna,
+        a dla x &gt; 0 dodatnia.
+    </p>
+
+    <p>
+        Funkcja posiada minimum lokalne w punkcie x = 0.
+    </p>
+
+</div>
+<div class="visual-box">
+
+    <p>
+        Na poniższej wizualizacji przedstawiono wykres funkcji
+        <strong>f(x)=x²</strong> oraz wykres jej pochodnej
+        <strong>f'(x)=2x</strong>.
+    </p>
+
+    <p>
+        Dla argumentów ujemnych pochodna jest ujemna, dlatego funkcja maleje.
+        Dla argumentów dodatnich pochodna jest dodatnia, dlatego funkcja rośnie.
+    </p>
+
+    <p>
+        W punkcie x = 0 pochodna przyjmuje wartość 0.
+        Jest to miejsce, w którym funkcja zmienia monotoniczność
+        z malejącej na rosnącą.
+    </p>
+
+    <p>
+        W rezultacie punkt (0, 0) jest minimum lokalnym funkcji.
+        Zauważ, że miejsce zerowe pochodnej odpowiada ekstremum funkcji.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/calculator/e3wf6qmw?embed"
+        width="800"
+        height="600"
+        allowfullscreen
+        style="border: 1px solid #e4e4e4; border-radius: 4px;"
+        frameborder="0">
+    </iframe>
+
+</div>
+<div class="remember-box">
+
+
+    <p>
+        Wróć do wizualizacji ze styczną i spróbuj znaleźć punkty,
+        w których styczna jest pozioma.
+    </p>
+
+    <p>
+        W takich punktach:
+    </p>
+
+    <div class="formula">
+        f'(x₀)=0
+    </div>
+
+    <p>
+        Są to kandydaci na maksima i minima lokalne funkcji.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Druga pochodna funkcji
+</h2>
+
+<p>
+    Dotychczas wykorzystywaliśmy pierwszą pochodną do badania
+    monotoniczności funkcji oraz wyznaczania ekstremów lokalnych.
+</p>
+
+<p>
+    W wielu sytuacjach interesuje nas również kształt wykresu funkcji.
+    Do tego celu wykorzystujemy drugą pochodną.
+</p>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+
+    <p>
+        Jeżeli funkcja f jest różniczkowalna, a jej pochodna f'
+        również jest różniczkowalna, to pochodną funkcji f'
+        nazywamy drugą pochodną funkcji f.
+    </p>
+
+    <div class="formula">
+        f''(x)
+    </div>
+
+</div>
+
+<div class="fact-box">
+<h2>Warto wiedzieć</h2>
+    <p>
+        Druga pochodna pozwala określać wypukłość, wklęsłość
+        oraz punkty przegięcia wykresu funkcji.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Wypukłość i wklęsłość funkcji
+</h2>
+
+<p>
+    Wypukłość i wklęsłość opisują sposób, w jaki zmienia się nachylenie
+    wykresu funkcji.
+</p>
+
+<h3>Funkcja wypukła</h3>
+
+<p>
+    Funkcja jest wypukła na przedziale, jeżeli jej wykres znajduje się
+    powyżej stycznej poprowadzonej w dowolnym punkcie tego przedziału.
+</p>
+
+<div class="formula">
+    f''(x) &gt; 0
+</div>
+
+<p>
+    Dodatnia druga pochodna oznacza, że funkcja jest wypukła.
+</p>
+
+<h3>Funkcja wklęsła</h3>
+
+<p>
+    Funkcja jest wklęsła na przedziale, jeżeli jej wykres znajduje się
+    poniżej stycznej poprowadzonej w dowolnym punkcie tego przedziału.
+</p>
+
+<div class="formula">
+    f''(x) &lt; 0
+</div>
+
+<p>
+    Ujemna druga pochodna oznacza, że funkcja jest wklęsła.
+</p>
+
+<div class="fact-box">
+
+   <h3>Warto wiedzieć</h3>
+    <p>
+        Jeżeli druga pochodna jest dodatnia, funkcja jest wypukła.
+        Jeżeli druga pochodna jest ujemna, funkcja jest wklęsła.
+    </p>
+
+</div>
+
+<h2 class="section-title">
+    Punkty przegięcia
+</h2>
+
+<p>
+    Punkt przegięcia to punkt, w którym funkcja zmienia wypukłość
+    na wklęsłość lub wklęsłość na wypukłość.
+</p>
+
+<div class="formula">
+    f''(x)=0
+</div>
+
+<p>
+    Warunek ten jest konieczny do istnienia punktu przegięcia,
+    jednak nie zawsze jest wystarczający.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        W punkcie przegięcia wykres zmienia swój kształt.
+        Po jednej stronie punktu funkcja jest wypukła,
+        a po drugiej stronie wklęsła.
+    </p>
+
+</div>
+
+
+
+</section>
+
+<section class="content-box" id="zadania">
+
+    <h2>Zadania</h2>
+
+    <p>
+        W tej części znajdą się zadania dotyczące pochodnych,
+        stycznych do wykresu oraz zastosowań pochodnej.
+    </p>
+
+    <div class="question-box">
+        <h3>Zadanie 1</h3>
+
+        <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+            <p style="color: #2d3748; line-height: 1.6;">
+                Która z poniższych krzywych może być wykresem pochodnej funkcji
+                przedstawionej na rysunku obok?
+                (Na rysunkach wszystkie sześć krzywych przedstawiono
+                w przedziale od \((-2\) do \(2\)).
+            </p>
+
+            <div style="text-align: center; margin: 20px 0;">
+                <img src="wykres7.png"
+                     alt="Wykres funkcji"
+                     style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+            </div>
+
+            <p style="color: #2d3748; line-height: 1.6;">
+                Wybierz poprawną odpowiedź.
+            </p>
+
+            <div style="text-align: center; margin: 20px 0;">
+                <img src="wykres8.png"
+                     alt="Odpowiedzi"
+                     style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;">
+            </div>
+
+        </div>
+
+        <details class="hint-box">
+            <summary>💡 Pokaż wskazówkę</summary>
+            <p>
+                Znak pochodnej informuje o monotoniczności funkcji.
+                Zwróć uwagę, w których miejscach funkcja rośnie, maleje
+                oraz gdzie posiada maksimum lub minimum lokalne.
+                W tych punktach pochodna przyjmuje wartość \(0\).
+            </p>
+        </details>
+
+        <details class="video-box">
+            <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+            <video controls class="video-player">
+                <source src="filmiki/pfilmik1.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania filmów.
+            </video>
+        </details>
+
+        <div class="question-source">
+            Źródło: Kangur Matematyczny, Student 1993, zadanie 9.
+        </div>
+
+    </div>
+    <div class="question-box">
+    <h3>Zadanie 2</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ile ekstremów lokalnych ma funkcja
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(x)=|x(x^2-4)(x+3)|+1998
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            ?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> 0</div>
+            <div class="option-item"><strong>B)</strong> 3</div>
+            <div class="option-item"><strong>C)</strong> 4</div>
+            <div class="option-item"><strong>D)</strong> 7</div>
+            <div class="option-item"><strong>E)</strong> 1997</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Stała \(1998\) tylko przesuwa wykres w górę, więc nie zmienia liczby ekstremów.
+            Zastanów się, jak wartość bezwzględna wpływa na miejsca zerowe wielomianu
+            \(x(x^2-4)(x+3)\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/pfilmik2.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+            Źródło: Kangur Matematyczny, Student 1998, zadanie 21.
+        </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 3</h3>
+
+    <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Zbadaj monotoniczność funkcji oraz wyznacz jej ekstrema lokalne.
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(x)=x^3-3x^2-9x+5
+            \]
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Oblicz pochodną \(f'(x)\), znajdź jej miejsca zerowe, a następnie
+            sprawdź znak pochodnej na otrzymanych przedziałach.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/pfilmik3.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    
+</div>
+<div class="question-box">
+    <h3>Zadanie 4</h3>
+
+    <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Zbadaj monotoniczność funkcji oraz wyznacz jej ekstrema lokalne.
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(x)=\frac{x^2+1}{x}
+            \]
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Najpierw wyznacz dziedzinę funkcji.
+            Następnie oblicz pochodną i znajdź miejsca, w których jest równa zeru.
+            Na końcu sporządź tabelę znaków pochodnej.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/pfilmik5.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 5</h3>
+
+    <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Wyznacz wszystkie wartości parametru \(m\), dla których funkcja
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            f(x)=x^3-3mx^2+3x
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            jest rosnąca na całej osi rzeczywistej.
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Oblicz pochodną funkcji. Następnie zastanów się, jaki warunek musi
+            spełniać trójmian kwadratowy, aby był nieujemny dla każdego
+            \(x\in\mathbb{R}\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/pfilmik4.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    
+</div>
+
+</section>
+
+</body>
+</html>

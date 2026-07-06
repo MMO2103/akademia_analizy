@@ -1,0 +1,1818 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciągi | Akademia Analizy</title>
+
+    <link rel="stylesheet" href="style.css">
+     <script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']]
+  }
+};
+</script>
+
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Akademia Analizy</div>
+
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="funkcje.html">Funkcje</a></li>
+            <li><a href="pochodne.html">Pochodne</a></li>
+        </ul>
+    </nav>
+
+    <header class="page-header">
+
+    <h1>📘 Ciągi </h1>
+
+    <p>
+        Wprowadzenie do jednego z najważniejszych działów analizy matematycznej.
+    </p>
+
+    <div class="page-nav">
+
+        <a href="#teoria" class="nav-button">
+             Teoria
+        </a>
+
+        <a href="#zadania" class="nav-button secondary">
+             Zadania 
+        </a>
+
+    </div>
+
+</header>
+
+    <section class="content-box">
+
+        <h2>Czym jest ciąg liczbowy?</h2>
+
+        <p>
+            Ciąg liczbowy można traktować jako uporządkowaną listę liczb.
+            Każda liczba w ciągu ma swój numer, który określa jej miejsce.
+        </p>
+
+        <p>Wyrazy ciągu oznaczamy najczęściej symbolami:</p>
+
+        <div class="formula">
+            a₁, a₂, a₃, ..., aₙ
+        </div>
+
+        <p>
+            gdzie <strong>aₙ</strong> oznacza n-ty wyraz ciągu.
+        </p>
+
+        <p>Na przykład:</p>
+
+        <div class="formula">
+            2, 4, 6, 8, 10, ...
+        </div>
+
+        <p>
+            Matematycznie ciąg jest szczególnym rodzajem funkcji,
+            która każdej liczbie naturalnej przyporządkowuje dokładnie
+            jedną liczbę rzeczywistą.
+        </p>
+
+        <div class="remember-box">
+            <h3>Zapamiętaj</h3>
+            <p>
+                Ciąg liczbowy jest funkcją przyporządkowującą każdej liczbie naturalnej
+                dokładnie jedną liczbę rzeczywistą. Intuicyjnie można go traktować
+                jako uporządkowaną listę liczb.
+            </p>
+        </div>
+
+        <div class="visual-box">
+
+    
+
+            <p>
+                Ciąg liczbowy można przedstawić na wykresie jako zbiór punktów
+                o współrzędnych <strong>(n, aₙ)</strong>, gdzie <strong>n</strong>
+                oznacza numer wyrazu, a <strong>aₙ</strong> jego wartość.
+            </p>
+
+            <p>
+                Na poniższym wykresie przedstawiono pierwszych dziesięć wyrazów ciągu
+                <strong>aₙ = 2n</strong>.
+            </p>
+
+            <div class="formula">
+                aₙ = 2n
+            </div>
+
+            <iframe
+                src="https://www.geogebra.org/material/iframe/id/tjqp8cux/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+                allowfullscreen>
+            </iframe>
+
+            <p style="margin-top:20px;">
+                Na wykresie widoczne są tylko pierwsze wyrazy ciągu.
+                Korzystając ze wzoru, można jednak wyznaczyć dowolny jego element,
+                nawet setny lub tysięczny.
+            </p>
+
+        </div>
+
+        <div class="visual-box">
+
+    
+
+            <p>
+                Rozważmy teraz ciąg, którego wyrazy są kwadratami kolejnych liczb naturalnych.
+            </p>
+
+            <div class="formula">
+                aₙ = n²
+            </div>
+
+            <p>Pierwsze wyrazy tego ciągu mają postać:</p>
+
+            <div class="formula">
+                1, 4, 9, 16, 25, 36, ...
+            </div>
+
+            <p>
+                Na poniższym wykresie przedstawiono kilka pierwszych wyrazów ciągu
+                <strong>aₙ = n²</strong>.
+            </p>
+
+            <iframe
+                src="https://www.geogebra.org/material/iframe/id/z8a3yj7u/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+                allowfullscreen>
+            </iframe>
+
+            <p style="margin-top:20px;">
+                Punkty nie układają się już na prostej. Im większy numer wyrazu,
+                tym szybciej rosną jego wartości.
+            </p>
+
+        </div>
+
+        <div class="question-box">
+
+            <h3>Zastanów się</h3>
+
+            <p>
+                Przyjrzyj się obu wykresom i odpowiedz na pytania.
+            </p>
+
+            <ul>
+                <li>Jaką wartość ma dziesiąty wyraz ciągu aₙ = 2n?</li>
+                <li>Jaką wartość ma dziesiąty wyraz ciągu aₙ = n²?</li>
+                <li>Jak będą wyglądały setne wyrazy obu ciągów?</li>
+                <li>Który ciąg rośnie szybciej dla dużych wartości n?</li>
+            </ul>
+
+        </div>
+
+        <h2 class="section-title">Sposoby opisywania ciągów</h2>
+
+        <p>
+            Do tej pory poznaliśmy ciąg jako uporządkowaną listę liczb.
+            W praktyce rzadko wypisuje się wszystkie wyrazy ciągu.
+            Zwykle opisuje się regułę, według której powstają kolejne elementy.
+        </p>
+
+        <h3>1. Wzór jawny</h3>
+
+        <p>
+            Wzór jawny pozwala obliczyć dowolny wyraz ciągu bez znajomości
+            wcześniejszych wyrazów. Wystarczy podstawić numer wyrazu do wzoru.
+        </p>
+
+        <div class="formula">
+            aₙ = 2n
+        </div>
+
+        <p>Na przykład:</p>
+
+        <div class="formula">
+            a₁₀ = 2 · 10 = 20
+        </div>
+
+        <h3>2. Wzór rekurencyjny</h3>
+
+        <p>
+            Wzór rekurencyjny opisuje sposób przechodzenia od jednego wyrazu
+            do następnego. Aby obliczyć kolejny wyraz, trzeba znać wcześniejszy.
+        </p>
+
+        <div class="formula">
+            a₁ = 7<br>
+            aₙ₊₁ = aₙ + 3
+        </div>
+
+        <p>
+            Oznacza to, że do każdego wyrazu dodajemy 3, aby otrzymać następny.
+        </p>
+
+        <div class="formula">
+            7, 10, 13, 16, 19, ...
+        </div>
+
+        <h3>Ciąg Fibonacciego</h3>
+
+        <p>
+            Jednym z najbardziej znanych ciągów określonych rekurencyjnie jest ciąg Fibonacciego.
+            Rozpoczyna się on od dwóch jedynek.
+        </p>
+
+        <div class="formula">
+            1, 1, 2, 3, 5, 8, 13, 21, ...
+        </div>
+
+        <p>
+            Każdy kolejny wyraz powstaje poprzez dodanie dwóch poprzednich wyrazów.
+        </p>
+
+        <div class="formula">
+            1 + 1 = 2<br><br>
+            1 + 2 = 3<br><br>
+            2 + 3 = 5<br><br>
+            3 + 5 = 8
+        </div>
+
+        <p>
+            Zależność tę można zapisać następująco:
+        </p>
+
+        <div class="formula">
+            F₁ = 1<br>
+            F₂ = 1<br><br>
+            Fₙ = Fₙ₋₁ + Fₙ₋₂
+        </div>
+
+
+        <h3>3. Opis słowny</h3>
+
+        <p>
+            Niektóre ciągi można określić bez podawania wzoru. Wystarczy opisać zasadę,
+            według której powstają kolejne wyrazy.
+        </p>
+
+        <ul>
+            <li>n-ta liczba pierwsza,</li>
+            <li>n-ta cyfra rozwinięcia dziesiętnego liczby π,</li>
+            <li>kolejne liczby parzyste.</li>
+        </ul>
+
+        <div class="question-box">
+
+            <h3>Zastanów się</h3>
+
+            <ul>
+                <li>Czy ciąg 3, 6, 9, 12, ... można zapisać wzorem jawnym?</li>
+                <li>Jak zapisać ten sam ciąg rekurencyjnie?</li>
+                <li>Który sposób opisu ciągu wydaje Ci się najbardziej intuicyjny?</li>
+            </ul>
+
+        </div>
+
+<h2 class="section-title">Ograniczoność ciągów</h2>
+
+<p>
+    Ograniczoność jest jedną z podstawowych własności ciągów liczbowych.
+    Intuicyjnie oznacza, że wyrazy ciągu nie wychodzą poza pewien ustalony zakres.
+</p>
+
+<h3>Ciąg ograniczony z dołu</h3>
+
+<p>
+    Ciąg jest ograniczony z dołu, jeżeli istnieje liczba <strong>m</strong>,
+    taka że każdy wyraz ciągu jest od niej większy lub równy.
+</p>
+
+<div class="formula">
+    Istnieje liczba m ∈ ℝ taka, że<br><br>
+    dla każdego n ∈ ℕ zachodzi<br><br>
+    <strong>aₙ ≥ m</strong>
+</div>
+
+<div class="visual-box">
+
+
+    <p>
+        Na wykresie wszystkie wyrazy ciągu znajdują się powyżej prostej
+        wyznaczonej przez liczbę <strong>m</strong>.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/yvcmsm9y/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<h3>Ciąg ograniczony z góry</h3>
+
+<p>
+    Ciąg jest ograniczony z góry, jeżeli istnieje liczba <strong>M</strong>,
+    taka że każdy wyraz ciągu jest od niej mniejszy lub równy.
+</p>
+
+<div class="formula">
+    Istnieje liczba M ∈ ℝ taka, że<br><br>
+    dla każdego n ∈ ℕ zachodzi<br><br>
+    <strong>aₙ ≤ M</strong>
+</div>
+
+<div class="visual-box">
+  
+
+    <p>
+        Na wykresie wszystkie wyrazy ciągu znajdują się poniżej prostej
+        wyznaczonej przez liczbę <strong>M</strong>.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/fzrbvnf3/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<div class="question-box">
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy ciąg może być jednocześnie ograniczony z góry i z dołu?</li>
+        <li>Czy ciąg aₙ = n jest ograniczony z góry?</li>
+        <li>Czy ciąg aₙ = -n jest ograniczony z dołu?</li>
+        <li>Podaj własny przykład ciągu ograniczonego z góry.</li>
+    </ul>
+</div>
+
+<div class="visual-box">
+   
+
+    <p>
+        Na poniższej wizualizacji przedstawiono ciąg, którego początkowe
+        wyrazy przyjmują bardzo różne wartości. Aby sprawdzić, czy ciąg
+        jest ograniczony, można wykorzystać suwak <strong>M</strong>
+        oraz zaznaczony obszar bezpieczeństwa.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/ekcbnwvb/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <h4>Eksperyment</h4>
+
+    <p>
+        Przesuwaj suwak <strong>M</strong> i sprawdź, kiedy wszystkie punkty
+        ciągu mieszczą się pomiędzy dwiema prostymi ograniczającymi:
+    </p>
+
+    <div class="formula">
+        y = M
+        <br><br>
+        y = -M
+    </div>
+</div>
+
+
+<h2 class="section-title">Monotoniczność ciągów</h2>
+
+<p>
+    Monotoniczność opisuje, w jaki sposób zmieniają się kolejne wyrazy ciągu.
+    Dzięki niej możemy określić, czy wartości ciągu rosną, maleją, czy też
+    pozostają na tym samym poziomie.
+</p>
+
+<h3>Ciąg rosnący</h3>
+
+<p>
+    Ciąg nazywamy <strong>rosnącym</strong>, jeżeli każdy kolejny wyraz jest
+    większy od poprzedniego.
+</p>
+
+<div class="formula">
+    a₁ &lt; a₂ &lt; a₃ &lt; ...
+</div>
+
+<div class="formula">
+    dla każdego n ∈ ℕ zachodzi<br><br>
+    <strong>aₙ &lt; aₙ₊₁</strong>
+</div>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        W ciągu rosnącym każdy następny wyraz jest większy od poprzedniego.
+    </p>
+</div>
+
+<h3>Ciąg niemalejący</h3>
+
+<p>
+    Ciąg nazywamy <strong>niemalejącym</strong>, jeżeli każdy kolejny wyraz
+    jest większy od poprzedniego albo jest mu równy.
+</p>
+
+<div class="formula">
+    a₁ ≤ a₂ ≤ a₃ ≤ ...
+</div>
+
+<div class="formula">
+    dla każdego n ∈ ℕ zachodzi<br><br>
+    <strong>aₙ ≤ aₙ₊₁</strong>
+</div>
+
+<div class="remember-box">
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        W ciągu niemalejącym wartości nie spadają. Mogą rosnąć albo przez pewien
+        czas pozostawać bez zmian.
+    </p>
+</div>
+
+<h3>Ciąg malejący i nierosnący</h3>
+
+<p>
+    Analogicznie definiuje się ciągi malejące i nierosnące.
+    Ciąg jest <strong>malejący</strong>, gdy każdy następny wyraz jest mniejszy
+    od poprzedniego. Ciąg jest <strong>nierosnący</strong>, gdy jego wartości
+    maleją albo pozostają bez zmian.
+</p>
+
+<div class="formula">
+    ciąg malejący: &nbsp; aₙ &gt; aₙ₊₁
+    <br><br>
+    ciąg nierosnący: &nbsp; aₙ ≥ aₙ₊₁
+</div>
+
+<div class="fact-box">
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Ciągi rosnące, malejące, niemalejące i nierosnące nazywamy
+        <strong>ciągami monotonicznymi</strong>.
+    </p>
+</div>
+
+<h3>Jak sprawdzić monotoniczność?</h3>
+
+<p>
+    Najczęściej bada się znak różnicy między kolejnym a poprzednim wyrazem ciągu.
+</p>
+
+<div class="formula">
+    aₙ₊₁ − aₙ
+</div>
+
+<p>
+    Jeżeli ta różnica jest dodatnia, ciąg rośnie. Jeżeli jest ujemna,
+    ciąg maleje. Jeżeli może być równa zero, mówimy o ciągu niemalejącym
+    albo nierosnącym.
+</p>
+
+<div class="question-box">
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy ciąg aₙ = 2n jest rosnący?</li>
+        <li>Czy ciąg aₙ = n² jest rosnący?</li>
+        <li>Czy ciąg 1, 2, 2, 3, 4, 4, 5 jest rosnący czy niemalejący?</li>
+        <li>Podaj przykład ciągu malejącego.</li>
+    </ul>
+</div>
+
+<h3>Wizualizacje monotoniczności</h3>
+
+<p>
+    Przyjrzyj się czterem wykresom ciągów. Na ich podstawie spróbuj rozpoznać,
+    który ciąg jest rosnący, niemalejący, malejący albo nierosnący.
+</p>
+
+
+<h3>Wizualizacje monotoniczności</h3>
+
+<p>
+    Przyjrzyj się każdej wizualizacji i wybierz odpowiedni typ ciągu.
+    Kolejność odpowiedzi w listach została celowo pomieszana.
+</p>
+
+
+
+<div class="visual-box">
+
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/qtmuzmpp/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <div class="quiz-box">
+        <p><strong>Jaki typ ciągu przedstawia ta wizualizacja?</strong></p>
+
+        <select id="quizB">
+            <option value="">Wybierz odpowiedź</option>
+            <option value="rosnacy">Rosnący</option>
+            <option value="nierosnacy">Nierosnący</option>
+            <option value="niemalejacy">Niemalejący</option>
+            <option value="malejacy">Malejący</option>
+        </select>
+
+        <button onclick="sprawdzQuiz('quizB', 'wynikB', 'niemalejacy')">Sprawdź</button>
+        <p id="wynikB"></p>
+    </div>
+
+</div>
+
+<div class="visual-box">
+
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/mc4xm3ja/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <div class="quiz-box">
+        <p><strong>Jaki typ ciągu przedstawia ta wizualizacja?</strong></p>
+
+        <select id="quizD">
+            <option value="">Wybierz odpowiedź</option>
+            <option value="nierosnacy">Nierosnący</option>
+            <option value="rosnacy">Rosnący</option>
+            <option value="malejacy">Malejący</option>
+            <option value="niemalejacy">Niemalejący</option>
+        </select>
+
+        <button onclick="sprawdzQuiz('quizD', 'wynikD', 'nierosnacy')">Sprawdź</button>
+        <p id="wynikD"></p>
+    </div>
+
+</div>
+
+<div class="visual-box">
+
+    
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/d5xu82b8/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <div class="quiz-box">
+        <p><strong>Jaki typ ciągu przedstawia ta wizualizacja?</strong></p>
+
+        <select id="quizC">
+            <option value="">Wybierz odpowiedź</option>
+            <option value="niemalejacy">Niemalejący</option>
+            <option value="malejacy">Malejący</option>
+            <option value="rosnacy">Rosnący</option>
+            <option value="nierosnacy">Nierosnący</option>
+        </select>
+
+        <button onclick="sprawdzQuiz('quizC', 'wynikC', 'malejacy')">Sprawdź</button>
+        <p id="wynikC"></p>
+    </div>
+
+</div>
+
+
+
+<script>
+function sprawdzQuiz(selectId, wynikId, poprawnaOdpowiedz) {
+    const odpowiedz = document.getElementById(selectId).value;
+    const wynik = document.getElementById(wynikId);
+
+    if (odpowiedz === "") {
+        wynik.innerHTML = "Wybierz jedną odpowiedź.";
+        wynik.style.color = "#475569";
+        return;
+    }
+
+    if (odpowiedz === poprawnaOdpowiedz) {
+        wynik.innerHTML = "Poprawna odpowiedź.";
+        wynik.style.color = "green";
+    } else {
+        wynik.innerHTML = "To nie jest poprawna odpowiedź. Spróbuj ponownie.";
+        wynik.style.color = "red";
+    }
+}
+</script>
+
+
+
+  
+
+    <div class="visual-box">
+
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/tjqp8cux/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <div class="quiz-box">
+        <p><strong>Jaki typ ciągu przedstawia ta wizualizacja?</strong></p>
+
+        <select id="quizA">
+            <option value="">Wybierz odpowiedź</option>
+            <option value="malejacy">Malejący</option>
+            <option value="rosnacy">Rosnący</option>
+            <option value="nierosnacy">Nierosnący</option>
+            <option value="niemalejacy">Niemalejący</option>
+        </select>
+
+        <button onclick="sprawdzQuiz('quizA', 'wynikA', 'rosnacy')">Sprawdź</button>
+        <p id="wynikA"></p>
+    </div>
+
+</div>
+
+
+<h2 class="section-title">Granica ciągu</h2>
+
+<p>
+    Jednym z najważniejszych pojęć analizy matematycznej jest granica ciągu.
+    Pozwala ona opisywać zachowanie wyrazów ciągu dla bardzo dużych wartości
+    numeru wyrazu.
+</p>
+
+<p>
+    Intuicyjnie mówimy, że ciąg ma granicę <strong>a</strong>, jeżeli jego
+    kolejne wyrazy coraz bardziej zbliżają się do liczby <strong>a</strong>.
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> aₙ = a
+</div>
+
+<p>
+    Oznacza to, że dla bardzo dużych wartości n wyrazy ciągu znajdują się
+    coraz bliżej liczby <strong>a</strong>.
+</p>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Ciąg jest zbieżny do liczby <strong>a</strong>, jeżeli jego wyrazy mogą być
+        dowolnie blisko liczby <strong>a</strong> po wybraniu odpowiednio dużego numeru wyrazu.
+    </p>
+
+</div>
+
+<h3>Przykład</h3>
+
+<p>
+    Rozważmy ciąg:
+</p>
+
+<div class="formula">
+    aₙ = <sup>1</sup>&frasl;<sub>n</sub>
+</div>
+
+<p>
+    Pierwsze wyrazy tego ciągu mają postać:
+</p>
+
+<div class="formula">
+1,
+<sup>1</sup>&frasl;<sub>2</sub>,
+<sup>1</sup>&frasl;<sub>3</sub>,
+<sup>1</sup>&frasl;<sub>4</sub>,
+<sup>1</sup>&frasl;<sub>5</sub>,
+...
+</div>
+
+<p>
+    Wraz ze wzrostem numeru wyrazu wartości stają się coraz mniejsze
+    i zbliżają się do zera.
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> aₙ = 0
+</div>
+
+<div class="fact-box">
+
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Granica ciągu nie musi być jednym z jego wyrazów.
+        W przypadku ciągu aₙ = 1/n liczba 0 nie pojawia się
+        wśród wyrazów ciągu, mimo że jest jego granicą.
+    </p>
+
+</div>
+
+<h3>Formalna definicja</h3>
+
+<p>
+    W analizie matematycznej granicę definiuje się za pomocą pojęcia
+    odległości od liczby a.
+</p>
+
+<div class="formula">
+
+    ∀ ε > 0
+
+    <br><br>
+
+    ∃ n₀ ∈ ℕ
+
+    <br><br>
+
+    ∀ n > n₀
+
+    <br><br>
+
+    |aₙ - a| < ε
+
+</div>
+
+<p>
+    Oznacza to, że niezależnie od tego, jak małą odległość ε wybierzemy,
+    od pewnego momentu wszystkie kolejne wyrazy ciągu będą znajdowały się
+    bliżej liczby <strong>a</strong> niż <strong>ε</strong>.
+</p>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy liczba 0 jest wyrazem ciągu aₙ = 1/n?</li>
+        <li>Dlaczego mimo to jest granicą tego ciągu?</li>
+        <li>Jak zachowuje się ciąg aₙ = 1/(n²)?</li>
+    </ul>
+
+</div>
+
+
+    <div class="visual-box">
+
+  
+
+    <p>
+        Na wykresie przedstawiono ciąg
+        <strong>aₙ = <sup>1</sup>&frasl;<sub>n</sub></strong>.
+        Wraz ze wzrostem numeru wyrazu jego wartości stają się coraz mniejsze
+        i zbliżają się do liczby 0.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/bqpypktq/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <p>
+        Symbol <strong>ε (epsilon)</strong> oznacza dodatnią liczbę określającą,
+        jak blisko granicy chcemy się znaleźć. Im mniejsze ε wybierzemy,
+        tym węższy staje się zaznaczony pas wokół liczby 0.
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> <sup>1</sup>&frasl;<sub>n</sub> = 0
+    </div>
+
+    <p>
+        Zauważ, że wyrazy ciągu nigdy nie osiągają wartości 0,
+        ale mogą znajdować się coraz bliżej tej liczby.
+    </p>
+
+</div>
+
+<div class="question-box">
+<h3>Zastanów się</h3>
+
+    <ul>
+        <li>Zmieniaj wartość ε za pomocą suwaka.</li>
+        <li>Obserwuj, jak zmienia się szerokość pasa wokół liczby 0.</li>
+        <li>Czy kolejne wyrazy ciągu mieszczą się coraz bliżej granicy?</li>
+        <li>Czy liczba 0 jest wyrazem tego ciągu?</li>
+    </ul>
+
+</div>
+
+<div class="visual-box">
+
+
+
+    <p>
+        Nie każdy ciąg dążący do granicy zachowuje się w sposób monotoniczny.
+        Niektóre ciągi mogą naprzemiennie przyjmować wartości większe i mniejsze
+        od swojej granicy, a mimo to coraz bardziej się do niej zbliżać.
+    </p>
+
+   <iframe
+    src="https://www.geogebra.org/material/iframe/id/phrwbqk8/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+    allowfullscreen>
+    </iframe>
+
+    <p style="margin-top:20px;">
+        Zwróć uwagę, że kolejne wyrazy ciągu znajdują się raz nad,
+        a raz pod liczbą 2. Odległość od granicy staje się jednak coraz
+        mniejsza, dlatego ciąg pozostaje zbieżny.
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> aₙ = 2
+    </div>
+
+</div>
+
+<div class="question-box">
+
+<h3>Zastanów się</h3>
+    <ul>
+        <li>Czy ciąg musi być rosnący lub malejący, aby mieć granicę?</li>
+        <li>Jak zachowuje się odległość wyrazów ciągu od granicy?</li>
+    </ul>
+
+</div>
+
+<h2 class="section-title">Granice niewłaściwe</h2>
+
+<p>
+    Nie każdy ciąg posiada granicę. Ciągi, które nie mają ani granicy
+    właściwej, ani granicy niewłaściwej, nazywamy
+    <strong>ciągami rozbieżnymi</strong>.
+</p>
+<h3>Granica równa ∞</h3>
+
+<p>
+    Jeżeli wyrazy ciągu stają się coraz większe i przekraczają każdą,
+    nawet bardzo dużą liczbę, zapisujemy:
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> aₙ = ∞
+</div>
+
+<p>
+    Oznacza to, że wartości ciągu rosną bez ograniczeń.
+</p>
+
+<div class="formula">
+    aₙ = n
+</div>
+
+<p>
+    Pierwsze wyrazy tego ciągu mają postać:
+</p>
+
+<div class="formula">
+    1, 2, 3, 4, 5, ...
+</div>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Zapis
+        <strong>lim<sub>n→∞</sub> aₙ = ∞</strong>
+        nie oznacza, że ∞ jest liczbą.
+        Oznacza jedynie, że wyrazy ciągu rosną bez ograniczeń.
+    </p>
+
+</div>
+
+<h3>Granica równa -∞</h3>
+
+<p>
+    Jeżeli wyrazy ciągu stają się coraz mniejsze i spadają poniżej
+    każdej ujemnej liczby, zapisujemy:
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> aₙ = -∞
+</div>
+
+<p>
+    Przykładem jest ciąg:
+</p>
+
+<div class="formula">
+    aₙ = -n
+</div>
+
+<div class="formula">
+    -1, -2, -3, -4, -5, ...
+</div>
+
+<div class="remember-box">
+
+    <h3>Zapamiętaj</h3>
+
+    <p>
+        Zapis
+        <strong>lim<sub>n→∞</sub> aₙ = -∞</strong>
+        oznacza, że wartości ciągu maleją bez ograniczeń.
+    </p>
+
+</div>
+
+<div class="visual-box">
+
+  
+
+    <p>
+        Niektóre ciągi nie zbliżają się do konkretnej liczby. Zamiast tego
+        ich wartości rosną bez ograniczeń.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/vy2gfxut/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <p style="margin-top:20px;">
+        Zauważ, że kolejne wyrazy ciągu stają się coraz większe.
+        Nie zbliżają się do żadnej konkretnej liczby, lecz rosną bez ograniczeń.
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> aₙ = ∞
+    </div>
+
+</div>
+
+<h3>Ciągi rozbieżne</h3>
+
+<p>
+    Nie wszystkie ciągi mają granicę właściwą lub niewłaściwą.
+    Takie ciągi nazywamy rozbieżnymi.
+</p>
+
+<p>
+    Przykładem jest ciąg:
+</p>
+
+<div class="formula">
+    aₙ = (-1)ⁿ
+</div>
+
+<div class="formula">
+    -1, 1, -1, 1, -1, 1, ...
+</div>
+
+<p>
+    Kolejne wyrazy nie zbliżają się ani do jednej liczby,
+    ani do ∞, ani do -∞.
+</p>
+
+<div class="visual-box">
+
+
+    <p>
+        Nie każdy ciąg posiada granicę. Niektóre ciągi nie zbliżają się
+        ani do konkretnej liczby, ani do ∞, ani do -∞.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/vn6t3q9k/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <p style="margin-top:20px;">
+        Kolejne wyrazy ciągu zmieniają się w taki sposób, że nie można
+        wskazać jednej liczby, do której dążą. Taki ciąg nazywamy
+        <strong>rozbieżnym</strong>.
+    </p>
+
+    
+
+</div>
+
+<div class="question-box">
+<h2>Zastanów się</h2> 
+
+    <ul>
+        <li>Czy ciąg aₙ = n² ma granicę właściwą czy niewłaściwą?</li>
+        <li>Jaka jest granica ciągu aₙ = -n²?</li>
+        <li>Dlaczego ciąg (-1)ⁿ nie posiada granicy?</li>
+    </ul>
+
+</div>
+
+
+<h2 class="section-title">Własności ciągów zbieżnych</h2>
+
+<h3>Czy ciąg zbieżny może być nieograniczony?</h3>
+
+<p>
+    Poznaliśmy już pojęcie granicy ciągu. Okazuje się, że każdy ciąg,
+    który posiada granicę właściwą, musi być ograniczony.
+</p>
+
+<div class="remember-box">
+
+    <h3>Twierdzenie</h3>
+
+    <p>
+        Jeżeli ciąg jest zbieżny do granicy właściwej, to jest ograniczony.
+    </p>
+
+</div>
+
+<p>
+    Intuicyjnie jest to naturalne. Jeżeli wyrazy ciągu zbliżają się
+    do pewnej liczby, to nie mogą jednocześnie „uciekać” do bardzo dużych
+    lub bardzo małych wartości.
+</p>
+
+<div class="remember-box">
+
+    <h3>Uwaga</h3>
+
+    <p>
+        Implikacja odwrotna nie jest prawdziwa.
+        Nie każdy ciąg ograniczony jest zbieżny.
+    </p>
+
+    <div class="formula">
+        aₙ = (-1)ⁿ
+    </div>
+
+    <p>
+        Ciąg ten jest ograniczony, ponieważ wszystkie jego wyrazy
+        należą do przedziału [-1, 1].
+        Nie posiada jednak granicy, ponieważ kolejne wyrazy
+        naprzemiennie przyjmują wartości 1 oraz -1.
+    </p>
+
+</div>
+
+<h3>Wartość bezwzględna, a granica</h3>
+
+<p>
+    Jeżeli granicą ciągu jest 0, to granicą ciągu utworzonego
+    z wartości bezwzględnych jego wyrazów również jest 0.
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> aₙ = 0
+    ⇔
+    lim<sub>n→∞</sub> |aₙ| = 0
+</div>
+
+<p>
+    Oznacza to, że przy badaniu zbieżności do zera nie ma znaczenia,
+    czy wyrazy ciągu są dodatnie czy ujemne, liczy się jedynie ich
+    odległość od zera.
+</p>
+
+<h2 class="section-title">Działania na granicach ciągów</h2>
+
+<p>
+    Jeżeli znamy granice dwóch ciągów, możemy często obliczyć granicę
+    nowego ciągu bez wypisywania jego kolejnych wyrazów.
+</p>
+
+<div class="remember-box">
+
+    <h3>Twierdzenie</h3>
+
+    <p>
+        Jeżeli ciągi <strong>(aₙ)</strong> oraz <strong>(bₙ)</strong> są zbieżne
+        do granic właściwych, to można wykonywać na ich granicach podstawowe działania
+        algebraiczne.
+    </p>
+
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> (aₙ + bₙ)
+    =
+    lim<sub>n→∞</sub> aₙ
+    +
+    lim<sub>n→∞</sub> bₙ
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> (aₙ - bₙ)
+    =
+    lim<sub>n→∞</sub> aₙ
+    -
+    lim<sub>n→∞</sub> bₙ
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> (c · aₙ)
+    =
+    c · lim<sub>n→∞</sub> aₙ
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> (aₙ · bₙ)
+    =
+    (lim<sub>n→∞</sub> aₙ)
+    ·
+    (lim<sub>n→∞</sub> bₙ)
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> 
+    <sup>aₙ</sup>&frasl;<sub>bₙ</sub>
+    =
+    <sup>lim<sub>n→∞</sub> aₙ</sup>&frasl;<sub>lim<sub>n→∞</sub> bₙ</sub>
+</div>
+
+<p>
+    Ostatni wzór można stosować tylko wtedy, gdy granica mianownika
+    jest różna od zera.
+</p>
+
+<div class="formula">
+    lim<sub>n→∞</sub> (aₙ)<sup>p</sup>
+    =
+    (lim<sub>n→∞</sub> aₙ)<sup>p</sup>
+</div>
+
+<div class="formula">
+    lim<sub>n→∞</sub> 
+    <sup>k</sup>√aₙ
+    =
+    <sup>k</sup>√(lim<sub>n→∞</sub> aₙ)
+</div>
+
+<div class="fact-box">
+
+    <h3>Warto wiedzieć</h3>
+
+    <p>
+        Zasady te działają wtedy, gdy rozważane ciągi mają granice właściwe.
+        W przypadku granic niewłaściwych trzeba zachować większą ostrożność,
+        ponieważ mogą pojawić się wyrażenia nieoznaczone.
+    </p>
+
+</div>
+
+<div class="question-box">
+
+    <h3>Zastanów się</h3>
+
+    <p>
+        Załóżmy, że:
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> aₙ = 2
+        oraz
+        lim<sub>n→∞</sub> bₙ = 5
+    </div>
+
+    <ul>
+        <li>Jaka jest granica ciągu aₙ + bₙ?</li>
+        <li>Jaka jest granica ciągu aₙ · bₙ?</li>
+        <li>Jaka jest granica ciągu 3aₙ?</li>
+        <li>Jaka jest granica ciągu <sup>aₙ</sup>&frasl;<sub>bₙ</sub>?</li>
+    </ul>
+
+</div>
+
+<h2 class="section-title">Twierdzenie o trzech ciągach</h2>
+
+<p>
+    Twierdzenie o trzech ciągach pozwala wyznaczyć granicę ciągu,
+    którego granica nie jest od razu widoczna.
+</p>
+
+<p>
+    Jeżeli od pewnego miejsca wyrazy jednego ciągu znajdują się
+    pomiędzy wyrazami dwóch innych ciągów, a oba te ciągi mają
+    tę samą granicę, to ciąg „ściśnięty” pomiędzy nimi również
+    ma tę samą granicę.
+</p>
+
+<div class="remember-box">
+
+    <h3>Twierdzenie o trzech ciągach</h3>
+
+    <p>
+        Jeżeli od pewnego momentu zachodzi:
+    </p>
+
+    <div class="formula">
+        aₙ ≤ bₙ ≤ cₙ
+    </div>
+
+    <p>
+        oraz
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> aₙ = lim<sub>n→∞</sub> cₙ = b
+    </div>
+
+    <p>
+        to:
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> bₙ = b
+    </div>
+
+</div>
+
+<p>
+    Można powiedzieć, że ciąg bₙ zostaje „ściśnięty”
+    pomiędzy dwoma ciągami dążącymi do tej samej granicy.
+</p>
+
+<div class="visual-box">
+
+
+    <p>
+        Na wykresie przedstawiono trzy ciągi. Wyrazy jednego z nich
+        znajdują się pomiędzy wyrazami dwóch pozostałych ciągów.
+    </p>
+
+    <iframe
+        src="https://www.geogebra.org/material/iframe/id/fukfeppr/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+        allowfullscreen>
+    </iframe>
+
+    <p style="margin-top:20px;">
+        Zauważ, że ciąg środkowy jest „ściśnięty” pomiędzy dwoma
+        pozostałymi ciągami. Jeżeli oba ciągi ograniczające dążą
+        do tej samej granicy, to ciąg znajdujący się pomiędzy nimi
+        również musi dążyć do tej granicy.
+    </p>
+
+    
+
+</div>
+
+<div class="humor-box">
+
+    <h3>😄 Matematyczny humor</h3>
+
+    <p>
+        <strong>Twierdzenie o policjantach i pijaku</strong>
+    </p>
+
+    <p>
+        Dwaj policjanci prowadzą między sobą pijaka.
+        Jeżeli policjanci dotrą do izby wytrzeźwień,
+        to pijak również tam trafi.
+    </p>
+
+    <p>
+        Podobnie działa twierdzenie o trzech ciągach.
+        Jeżeli ciąg <strong>bₙ</strong> znajduje się pomiędzy
+        ciągami <strong>aₙ</strong> i <strong>cₙ</strong>,
+        a oba te ciągi dążą do tej samej granicy,
+        to ciąg <strong>bₙ</strong> również musi do niej dążyć.
+    </p>
+
+</div>
+
+<h2 class="section-title">Ciąg monotoniczny i ograniczony</h2>
+
+<p>
+    Wcześniej poznaliśmy pojęcia monotoniczności oraz ograniczoności ciągu.
+    Okazuje się, że istnieje między nimi ważna zależność.
+</p>
+
+<div class="remember-box">
+
+    <h3>Twierdzenie</h3>
+
+    <p>
+        Jeżeli ciąg jest <strong>rosnący</strong> oraz
+        <strong>ograniczony z góry</strong>,
+        to posiada granicę właściwą.
+    </p>
+
+</div>
+
+<p>
+    Intuicyjnie oznacza to, że wyrazy ciągu stale rosną,
+    ale nie mogą przekroczyć pewnej wartości granicznej.
+    W rezultacie ciąg coraz bardziej zbliża się do tej liczby.
+</p>
+
+<div class="visual-box">
+
+    <iframe
+    src="https://www.geogebra.org/material/iframe/id/fjjwknyf/width/900/height/500/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+    allowfullscreen>
+</iframe>
+
+    <p>
+        Na wykresie przedstawiono ciąg rosnący, którego wszystkie wyrazy
+        znajdują się poniżej liczby 5.
+    </p>
+
+    <p>
+        Kolejne wyrazy ciągu przyjmują coraz większe wartości,
+        ale nie mogą przekroczyć poziomu wyznaczonego przez liczbę 5.
+    </p>
+
+    <p>
+        W takiej sytuacji ciąg musi posiadać granicę właściwą.
+        Jego granicą jest liczba 5.
+    </p>
+
+    <div class="formula">
+        lim<sub>n→∞</sub> aₙ = 5
+    </div>
+
+</div>
+
+<div class="question-box">
+    <h3>Zastanów się</h3>
+
+    <ul>
+        <li>Czy każdy ciąg rosnący jest zbieżny?</li>
+        <li>Dlaczego ciąg aₙ = n nie spełnia założeń twierdzenia?</li>
+    </ul>
+
+</div>
+
+
+  <div class="video-section">
+
+    <h3>Rozwiązanie wideo</h3>
+
+    
+
+</div>
+  </section>
+<section class="content-box" id="zadania">
+
+    <h2>Zadania</h2>
+
+    <p>
+        W tej części znajdują się zadania dotyczące ciągów.
+    </p>
+    <div class="question-box">
+    <h3>Zadanie 1</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Rozważmy dwa ciągi arytmetyczne:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            5,\ 20,\ 35,\ldots
+            \qquad \text{oraz} \qquad
+            35,\ 61,\ 87,\ldots
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ile różnych ciągów arytmetycznych o dodatnich wyrazach całkowitych
+            zawiera wszystkie wyrazy obu tych ciągów?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> \(1\)</div>
+            <div class="option-item"><strong>B)</strong> \(3\)</div>
+            <div class="option-item"><strong>C)</strong> \(5\)</div>
+            <div class="option-item"><strong>D)</strong> \(26\)</div>
+            <div class="option-item"><strong>E)</strong> Nieskończenie wiele</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Oblicz różnice obu ciągów: \(15\) oraz \(26\). Różnica szukanego ciągu
+            musi być wspólnym dzielnikiem tych różnic oraz pasować do przesunięcia między wyrazami.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik2.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2011, zadanie 22.
+    </div>
+</div>
+
+    <div class="question-box">
+    <h3>Zadanie 2</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg geometryczny \((a_n)_{n\ge 1}\) ma tę własność, że
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \(a_{2003} &lt; a_{2002} &lt; a_{2004}\)
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Wówczas na pewno:
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> \(a_{2003}\cdot a_{2004}>0\)</div>
+            <div class="option-item"><strong>B)</strong> \(a_{2002}\cdot a_{2003}<0\)</div>
+            <div class="option-item"><strong>C)</strong> \(a_{2002}\cdot a_{2004}<0\)</div>
+            <div class="option-item"><strong>D)</strong> \(a_{2002}<0\)</div>
+            <div class="option-item"><strong>E)</strong> \(a_{2002}\cdot a_{2003}>0\)</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            W ciągu geometrycznym trzy kolejne wyrazy mają postać
+            \(a\), \(aq\), \(aq^2\). Zapisz tak wyrazy
+            \(a_{2002}\), \(a_{2003}\), \(a_{2004}\) i przeanalizuj znaki.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik5.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2004, zadanie 21.
+    </div>
+</div>
+    <div class="question-box">
+    <h3>Zadanie 3</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg liczbowy \((a_n)\) jest zdefiniowany wzorami:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            a_1=0,\qquad
+            a_{n+1}=a_n+(-1)^n n,\qquad n\ge1.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Jeżeli \(a_k=2008\), to ile jest równe \(k\)?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+
+            <div class="option-item"><strong>A)</strong> 2008</div>
+            <div class="option-item"><strong>B)</strong> 4016</div>
+            <div class="option-item"><strong>C)</strong> 4017</div>
+            <div class="option-item"><strong>D)</strong> 2009</div>
+            <div class="option-item"><strong>E)</strong> Inna liczba</div>
+
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Wypisz kilka pierwszych wyrazów ciągu i spróbuj zauważyć zależność
+            między wyrazami o numerach parzystych i nieparzystych.
+            Następnie wyznacz wzór dla odpowiedniej podgrupy wyrazów.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik6.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2008, zadanie 24.
+    </div>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 4</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg liczb \((a_n)\) zdefiniowano następująco:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            a_0=1,\qquad
+            a_1=2,\qquad
+            a_{n+2}=a_n+(a_{n+1})^2
+            \quad \text{dla } n\ge0.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Reszta z dzielenia \(a_{2009}\) przez \(7\) jest równa:
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> 0</div>
+            <div class="option-item"><strong>B)</strong> 1</div>
+            <div class="option-item"><strong>C)</strong> 2</div>
+            <div class="option-item"><strong>D)</strong> 5</div>
+            <div class="option-item"><strong>E)</strong> 6</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Licz wyrazy ciągu modulo \(7\), zamiast obliczać je dokładnie.
+            Poszukaj okresu w parach kolejnych reszt \((a_n,a_{n+1})\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik7.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2009, zadanie 30.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 5</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg \((a_n)\) zadany jest następująco:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            a_1=1,\qquad
+            a_{m+n}=a_m+a_n+mn.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ile jest równe \(a_{100}\)?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> 100</div>
+            <div class="option-item"><strong>B)</strong> 1000</div>
+            <div class="option-item"><strong>C)</strong> 2012</div>
+            <div class="option-item"><strong>D)</strong> 4950</div>
+            <div class="option-item"><strong>E)</strong> 5050</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Podstaw \(m=1\). Otrzymasz zależność rekurencyjną dla kolejnych wyrazów ciągu.
+            Następnie spróbuj odgadnąć wzór jawny i udowodnić go przez indukcję.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik8.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2013, zadanie 29.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 6</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg \((s_n)\) określony jest wzorem
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            s_n=\sum_{k=1}^{n}\frac{1}{k(k+1)}.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg ten:
+        </p>
+
+        <div class="options-grid" style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> jest rozbieżny.</div>
+            <div class="option-item"><strong>B)</strong> ma granicę \(1\).</div>
+            <div class="option-item"><strong>C)</strong> ma granicę \(0\).</div>
+            <div class="option-item"><strong>D)</strong> jest zbieżny do granicy \(l\in(0,1)\).</div>
+            <div class="option-item"><strong>E)</strong> jest zbieżny do granicy \(l\in(1,+\infty)\).</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Rozłóż ułamek na różnicę:
+            \[
+            \frac{1}{k(k+1)}=\frac{1}{k}-\frac{1}{k+1}.
+            \]
+            Wtedy suma zacznie się skracać.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik9.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 1995, zadanie 11.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 7</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg \((a_1,a_2,a_3,\ldots,a_{50})\) ma tę własność, że spośród wszystkich
+            \(\binom{50}{2}\) iloczynów dwóch wyrazów tego ciągu dokładnie \(522\)
+            są ujemne. Ile wyrazów tego ciągu jest równych zero?
+        </p>
+
+        <div class="options-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 20px 0; color: #4a5568;">
+            <div class="option-item"><strong>A)</strong> 1</div>
+            <div class="option-item"><strong>B)</strong> 3</div>
+            <div class="option-item"><strong>C)</strong> 7</div>
+            <div class="option-item"><strong>D)</strong> 11</div>
+            <div class="option-item"><strong>E)</strong> Nie można tego wyliczyć</div>
+        </div>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Iloczyn dwóch liczb jest ujemny wtedy i tylko wtedy, gdy jedna z nich jest dodatnia,
+            a druga ujemna. Oznacz liczbę wyrazów dodatnich przez \(d\), a ujemnych przez \(u\).
+            Wtedy \(d\cdot u=522\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik10.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+        Źródło: Kangur Matematyczny, Student 2012, zadanie 17.
+    </div>
+</div>
+<div class="question-box">
+    <h3>Zadanie 8</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Ciąg \((a_n)\), zwany ciągiem Fibonacciego, określony jest następująco:
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            a_1=a_2=1,
+            \]
+            \[
+            a_{n+2}=a_{n+1}+a_n,\qquad n\ge1.
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Wykazać, że liczba \(a_{2009}\) jest podzielna przez \(6\).
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Rozważ kolejne reszty z dzielenia wyrazów ciągu Fibonacciego przez \(6\).
+            Spróbuj zauważyć, że reszty zaczynają się okresowo powtarzać, a następnie
+            sprawdź, jaki jest okres tego ciągu modulo \(6\).
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik11.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+   <div class="question-source">
+    Źródło: Jan Kowalik, Tomasz Szwed, <i>Matematyka dla odważnych</i>, zadanie 5.1.
+</div>
+
+</div>
+<div class="question-box">
+    <h3>Zadanie 9</h3>
+
+    <div class="question-box" style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: sans-serif; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            Wykazać, że ciąg określony rekurencyjnie
+        </p>
+
+        <div class="formula-container" style="text-align: center; margin: 15px 0; background-color: #f7fafc; padding: 10px; border-radius: 6px; color: #2d3748;">
+            \[
+            a_1=\sqrt{2},
+            \]
+            \[
+            a_{n+1}=\sqrt{2+a_n},\qquad n=1,2,\ldots
+            \]
+        </div>
+
+        <p style="color: #2d3748; line-height: 1.6;">
+            jest rosnący.
+        </p>
+
+    </div>
+
+    <details class="hint-box">
+        <summary>💡 Pokaż wskazówkę</summary>
+        <p>
+            Zastosuj indukcję matematyczną. Załóż, że
+            \(a_{n+1}>a_n\), a następnie wykorzystaj fakt,
+            że funkcja \(f(x)=\sqrt{2+x}\) jest rosnąca.
+        </p>
+    </details>
+
+    <details class="video-box">
+        <summary>▶️ Pokaż rozwiązanie wideo</summary>
+
+        <video controls class="video-player">
+            <source src="filmiki/cfilmik12.mp4" type="video/mp4">
+            Twoja przeglądarka nie obsługuje odtwarzania filmów.
+        </video>
+    </details>
+
+    <div class="question-source">
+    Źródło: Jan Kowalik, Tomasz Szwed, <i>Matematyka dla odważnych</i>, zadanie 5.7.
+</div>
+
+</div>
+
+</section>
+</body>
+
+</html>
+
